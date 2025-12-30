@@ -1,0 +1,13111 @@
+format
+3 7 11 14 17 62428
+18 37897
+19 30213
+20 23838
+21 16138
+22 7599
+23 2200
+24 296
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 180609
+18 118181
+19 80284
+20 50071
+21 26233
+22 10095
+23 2496
+24 296
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.4401
+all need powder -2.12947
+delete speed < 18 need powder 4.62953
+delete speed < 19 need powder 4.13748
+delete speed < 20 need powder 3.74519
+delete speed < 21 need powder 3.43567
+delete speed < 22 need powder 3.22614
+need waste money 39423
+
+format
+1 5 8 11 17 167438
+18 96193
+19 56382
+20 34714
+21 19258
+22 7947
+23 2231
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 384472
+18 217034
+19 120841
+20 64459
+21 29745
+22 10487
+23 2540
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 25.3907
+all need powder 3.35707
+delete speed < 18 need powder 23.217
+delete speed < 19 need powder 21.9681
+delete speed < 20 need powder 21.2362
+delete speed < 21 need powder 20.7855
+delete speed < 22 need powder 20.5355
+need waste money 125063
+
+format
+1 5 8 12 17 168172
+18 97081
+19 56220
+20 34804
+21 19273
+22 7803
+23 2190
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 385852
+18 217680
+19 120599
+20 64379
+21 29575
+22 10302
+23 2499
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 22.2031
+all need powder 2.48129
+delete speed < 18 need powder 20.0201
+delete speed < 19 need powder 18.7599
+delete speed < 20 need powder 18.0301
+delete speed < 21 need powder 17.5783
+delete speed < 22 need powder 17.3281
+need waste money 108764
+
+format
+1 5 8 13 17 127069
+18 96650
+19 56020
+20 34597
+21 19257
+22 7943
+23 2184
+24 299
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 344019
+18 216950
+19 120300
+20 64280
+21 29683
+22 10426
+23 2483
+24 299
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 18.6716
+all need powder 1.51099
+delete speed < 18 need powder 17.0224
+delete speed < 19 need powder 15.7679
+delete speed < 20 need powder 15.0408
+delete speed < 21 need powder 14.5918
+delete speed < 22 need powder 14.3419
+need waste money 93527.9
+
+format
+1 5 9 11 17 147706
+18 89160
+19 56542
+20 34731
+21 19253
+22 7901
+23 2151
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 357789
+18 210083
+19 120923
+20 64381
+21 29650
+22 10397
+23 2496
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 21.7084
+all need powder 2.34531
+delete speed < 18 need powder 19.7911
+delete speed < 19 need powder 18.6337
+delete speed < 20 need powder 17.8997
+delete speed < 21 need powder 17.4489
+delete speed < 22 need powder 17.199
+need waste money 108762
+
+format
+1 5 9 12 17 147562
+18 88664
+19 56055
+20 34553
+21 19246
+22 7970
+23 2222
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 356596
+18 209034
+19 120370
+20 64315
+21 29762
+22 10516
+23 2546
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 19.2068
+all need powder 1.65672
+delete speed < 18 need powder 17.2911
+delete speed < 19 need powder 16.1401
+delete speed < 20 need powder 15.4124
+delete speed < 21 need powder 14.9638
+delete speed < 22 need powder 14.7139
+need waste money 96104.1
+
+format
+1 5 9 13 17 116836
+18 89156
+19 55832
+20 35167
+21 19333
+22 7899
+23 2273
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 326805
+18 209969
+19 120813
+20 64981
+21 29814
+22 10481
+23 2582
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 16.5859
+all need powder 0.936106
+delete speed < 18 need powder 15.0691
+delete speed < 19 need powder 13.9117
+delete speed < 20 need powder 13.1869
+delete speed < 21 need powder 12.7304
+delete speed < 22 need powder 12.4794
+need waste money 84716.9
+
+format
+1 5 9 14 17 87363
+18 65840
+19 56123
+20 34342
+21 19194
+22 7860
+23 2198
+24 292
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 273212
+18 185849
+19 120009
+20 63886
+21 29544
+22 10350
+23 2490
+24 292
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.1903
+all need powder 0.277689
+delete speed < 18 need powder 13.0562
+delete speed < 19 need powder 12.2016
+delete speed < 20 need powder 11.473
+delete speed < 21 need powder 11.0273
+delete speed < 22 need powder 10.7781
+need waste money 76096.8
+
+format
+1 5 10 11 17 124064
+18 75162
+19 51279
+20 34326
+21 19160
+22 7687
+23 2167
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 314190
+18 190126
+19 114964
+20 63685
+21 29359
+22 10199
+23 2512
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 18.766
+all need powder 1.53518
+delete speed < 18 need powder 17.1553
+delete speed < 19 need powder 16.1795
+delete speed < 20 need powder 15.5137
+delete speed < 21 need powder 15.0681
+delete speed < 22 need powder 14.8193
+need waste money 97106.9
+
+format
+1 5 10 12 17 124727
+18 75652
+19 50656
+20 34697
+21 19259
+22 7952
+23 2204
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 315471
+18 190744
+19 115092
+20 64436
+21 29739
+22 10480
+23 2528
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 16.3863
+all need powder 0.881516
+delete speed < 18 need powder 14.7672
+delete speed < 19 need powder 13.7851
+delete speed < 20 need powder 13.1276
+delete speed < 21 need powder 12.6772
+delete speed < 22 need powder 12.4272
+need waste money 84918.9
+
+format
+1 5 10 13 17 101525
+18 75416
+19 50960
+20 34515
+21 19382
+22 7962
+23 2192
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 292276
+18 190751
+19 115335
+20 64375
+21 29860
+22 10478
+23 2516
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.343
+all need powder 0.318836
+delete speed < 18 need powder 13.0249
+delete speed < 19 need powder 12.0458
+delete speed < 20 need powder 11.3842
+delete speed < 21 need powder 10.9361
+delete speed < 22 need powder 10.6844
+need waste money 76061.7
+
+format
+1 5 10 14 17 80090
+18 59026
+19 51282
+20 34369
+21 19454
+22 8069
+23 2280
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 254884
+18 174794
+19 115768
+20 64486
+21 30117
+22 10663
+23 2594
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.6743
+all need powder -0.138497
+delete speed < 18 need powder 11.6348
+delete speed < 19 need powder 10.8687
+delete speed < 20 need powder 10.2031
+delete speed < 21 need powder 9.75706
+delete speed < 22 need powder 9.50457
+need waste money 70034.6
+
+format
+1 5 10 15 17 60904
+18 40015
+19 36581
+20 34748
+21 19329
+22 8035
+23 2196
+24 336
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 202144
+18 141240
+19 101225
+20 64644
+21 29896
+22 10567
+23 2532
+24 336
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.9332
+all need powder -0.618046
+delete speed < 18 need powder 10.1426
+delete speed < 19 need powder 9.62316
+delete speed < 20 need powder 9.14831
+delete speed < 21 need powder 8.69725
+delete speed < 22 need powder 8.44635
+need waste money 64642.2
+
+format
+1 6 8 11 17 158695
+18 90765
+19 53240
+20 34003
+21 19214
+22 8015
+23 2171
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 366436
+18 207741
+19 116976
+20 63736
+21 29733
+22 10519
+23 2504
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 23.5448
+all need powder 2.85003
+delete speed < 18 need powder 21.4847
+delete speed < 19 need powder 20.3064
+delete speed < 20 need powder 19.6153
+delete speed < 21 need powder 19.1739
+delete speed < 22 need powder 18.9245
+need waste money 117087
+
+format
+1 6 8 12 17 158725
+18 90377
+19 53761
+20 34139
+21 19201
+22 8004
+23 2117
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 366673
+18 207948
+19 117571
+20 63810
+21 29671
+22 10470
+23 2466
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 20.4381
+all need powder 1.99614
+delete speed < 18 need powder 18.3777
+delete speed < 19 need powder 17.2046
+delete speed < 20 need powder 16.5067
+delete speed < 21 need powder 16.0636
+delete speed < 22 need powder 15.8143
+need waste money 101214
+
+format
+1 6 8 13 17 121023
+18 90178
+19 53722
+20 33622
+21 19153
+22 7949
+23 2244
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 328238
+18 207215
+19 117037
+20 63315
+21 29693
+22 10540
+23 2591
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 17.1305
+all need powder 1.08658
+delete speed < 18 need powder 15.5596
+delete speed < 19 need powder 14.389
+delete speed < 20 need powder 13.6917
+delete speed < 21 need powder 13.2553
+delete speed < 22 need powder 13.0067
+need waste money 86934.3
+
+format
+1 6 9 11 17 141688
+18 83853
+19 53573
+20 34025
+21 19180
+22 8052
+23 2175
+24 320
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 342866
+18 201178
+19 117325
+20 63752
+21 29727
+22 10547
+23 2495
+24 320
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 20.2739
+all need powder 1.9514
+delete speed < 18 need powder 18.4348
+delete speed < 19 need powder 17.3464
+delete speed < 20 need powder 16.651
+delete speed < 21 need powder 16.2094
+delete speed < 22 need powder 15.9604
+need waste money 102571
+
+format
+1 6 9 12 17 140508
+18 83106
+19 53768
+20 34086
+21 19148
+22 7998
+23 2220
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 341158
+18 200650
+19 117544
+20 63776
+21 29690
+22 10542
+23 2544
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 17.8079
+all need powder 1.27199
+delete speed < 18 need powder 15.9838
+delete speed < 19 need powder 14.9049
+delete speed < 20 need powder 14.2069
+delete speed < 21 need powder 13.7644
+delete speed < 22 need powder 13.5158
+need waste money 90116.7
+
+format
+1 6 9 13 17 111586
+18 83483
+19 53335
+20 34107
+21 19390
+22 7931
+23 2222
+24 336
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 312390
+18 200804
+19 117321
+20 63986
+21 29879
+22 10489
+23 2558
+24 336
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 15.2703
+all need powder 0.576008
+delete speed < 18 need powder 13.8222
+delete speed < 19 need powder 12.7387
+delete speed < 20 need powder 12.0466
+delete speed < 21 need powder 11.6039
+delete speed < 22 need powder 11.3523
+need waste money 79108.1
+
+format
+1 6 9 14 17 84099
+18 62476
+19 53732
+20 33905
+21 19347
+22 7844
+23 2144
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 263887
+18 179788
+19 117312
+20 63580
+21 29675
+22 10328
+23 2484
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.1046
+all need powder -0.0216254
+delete speed < 18 need powder 12.0127
+delete speed < 19 need powder 11.2016
+delete speed < 20 need powder 10.504
+delete speed < 21 need powder 10.0638
+delete speed < 22 need powder 9.81265
+need waste money 71285.2
+
+format
+1 6 10 11 17 122130
+18 71442
+19 48946
+20 34038
+21 19349
+22 7753
+23 2197
+24 359
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 306214
+18 184084
+19 112642
+20 63696
+21 29658
+22 10309
+23 2556
+24 359
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 17.8453
+all need powder 1.28298
+delete speed < 18 need powder 16.2599
+delete speed < 19 need powder 15.3326
+delete speed < 20 need powder 14.6972
+delete speed < 21 need powder 14.2554
+delete speed < 22 need powder 14.0042
+need waste money 93008.9
+
+format
+1 6 10 12 17 121664
+18 72346
+19 48542
+20 33756
+21 19047
+22 8118
+23 2141
+24 364
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 305978
+18 184314
+19 111968
+20 63426
+21 29670
+22 10623
+23 2505
+24 364
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 15.4477
+all need powder 0.623143
+delete speed < 18 need powder 13.8683
+delete speed < 19 need powder 12.9291
+delete speed < 20 need powder 12.299
+delete speed < 21 need powder 11.8608
+delete speed < 22 need powder 11.6135
+need waste money 80796.5
+
+format
+1 6 10 13 17 98109
+18 71932
+19 48875
+20 33634
+21 19325
+22 7829
+23 2197
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 282228
+18 184119
+19 112187
+20 63312
+21 29678
+22 10353
+23 2524
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.4101
+all need powder 0.0633371
+delete speed < 18 need powder 12.1366
+delete speed < 19 need powder 11.2029
+delete speed < 20 need powder 10.5685
+delete speed < 21 need powder 10.1319
+delete speed < 22 need powder 9.88107
+need waste money 72006.9
+
+format
+1 6 10 14 17 78431
+18 56506
+19 49126
+20 33868
+21 19117
+22 7859
+23 2190
+24 295
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 247392
+18 168961
+19 112455
+20 63329
+21 29461
+22 10344
+23 2485
+24 295
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 11.839
+all need powder -0.368892
+delete speed < 18 need powder 10.8209
+delete speed < 19 need powder 10.0874
+delete speed < 20 need powder 9.44971
+delete speed < 21 need powder 9.01007
+delete speed < 22 need powder 8.76192
+need waste money 66295.4
+
+format
+1 6 10 15 17 60773
+18 39032
+19 35234
+20 33769
+21 19135
+22 7882
+23 2111
+24 352
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 198288
+18 137515
+19 98483
+20 63249
+21 29480
+22 10345
+23 2463
+24 352
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.2036
+all need powder -0.818908
+delete speed < 18 need powder 9.41469
+delete speed < 19 need powder 8.90799
+delete speed < 20 need powder 8.4506
+delete speed < 21 need powder 8.01223
+delete speed < 22 need powder 7.76383
+need waste money 61227.1
+
+format
+1 6 11 11 17 108757
+18 56362
+19 39945
+20 30573
+21 19160
+22 7884
+23 2142
+24 354
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 265177
+18 156420
+19 100058
+20 60113
+21 29540
+22 10380
+23 2496
+24 354
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 15.6899
+all need powder 0.689832
+delete speed < 18 need powder 14.2781
+delete speed < 19 need powder 13.5464
+delete speed < 20 need powder 13.0279
+delete speed < 21 need powder 12.631
+delete speed < 22 need powder 12.3823
+need waste money 85098.4
+
+format
+1 6 11 12 17 108764
+18 56412
+19 39598
+20 30386
+21 19360
+22 7843
+23 2159
+24 332
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 264854
+18 156090
+19 99678
+20 60080
+21 29694
+22 10334
+23 2491
+24 332
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.2864
+all need powder 0.0296294
+delete speed < 18 need powder 11.8747
+delete speed < 19 need powder 11.1425
+delete speed < 20 need powder 10.6285
+delete speed < 21 need powder 10.2341
+delete speed < 22 need powder 9.98283
+need waste money 72833.1
+
+format
+1 6 11 13 17 85527
+18 56476
+19 39373
+20 30540
+21 19340
+22 7915
+23 2099
+24 365
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 241635
+18 156108
+19 99632
+20 60259
+21 29719
+22 10379
+23 2464
+24 365
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 11.2887
+all need powder -0.520962
+delete speed < 18 need powder 10.1783
+delete speed < 19 need powder 9.4451
+delete speed < 20 need powder 8.93392
+delete speed < 21 need powder 8.53743
+delete speed < 22 need powder 8.28634
+need waste money 64198
+
+format
+1 6 11 14 17 71836
+18 45482
+19 39548
+20 30395
+21 19211
+22 7928
+23 2201
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 216916
+18 145080
+19 99598
+20 60050
+21 29655
+22 10444
+23 2516
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.1943
+all need powder -0.82157
+delete speed < 18 need powder 9.26176
+delete speed < 19 need powder 8.67132
+delete speed < 20 need powder 8.15791
+delete speed < 21 need powder 7.76333
+delete speed < 22 need powder 7.51394
+need waste money 60276.2
+
+format
+1 6 11 15 17 59642
+18 34572
+19 30353
+20 30314
+21 19264
+22 7969
+23 2220
+24 296
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 184630
+18 124988
+19 90416
+20 60063
+21 29749
+22 10485
+23 2516
+24 296
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.14087
+all need powder -1.11188
+delete speed < 18 need powder 8.36649
+delete speed < 19 need powder 7.91761
+delete speed < 20 need powder 7.52351
+delete speed < 21 need powder 7.12991
+delete speed < 22 need powder 6.87979
+need waste money 57031
+
+format
+1 6 11 16 17 58596
+18 21325
+19 17857
+20 20001
+21 19052
+22 7899
+23 2265
+24 372
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 147367
+18 88771
+19 67446
+20 49589
+21 29588
+22 10536
+23 2637
+24 372
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.92371
+all need powder -1.44606
+delete speed < 18 need powder 7.16301
+delete speed < 19 need powder 6.88617
+delete speed < 20 need powder 6.65434
+delete speed < 21 need powder 6.39469
+delete speed < 22 need powder 6.14735
+need waste money 53311.2
+
+format
+2 5 8 11 17 166952
+18 95717
+19 55172
+20 34378
+21 18989
+22 7991
+23 2239
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 381793
+18 214841
+19 119124
+20 63952
+21 29574
+22 10585
+23 2594
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 24.8656
+all need powder 3.21156
+delete speed < 18 need powder 22.6978
+delete speed < 19 need powder 21.455
+delete speed < 20 need powder 20.7387
+delete speed < 21 need powder 20.2923
+delete speed < 22 need powder 20.0458
+need waste money 122716
+
+format
+2 5 8 12 17 166384
+18 95476
+19 55404
+20 34265
+21 19289
+22 7850
+23 2216
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 381212
+18 214828
+19 119352
+20 63948
+21 29683
+22 10394
+23 2544
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 21.6751
+all need powder 2.3365
+delete speed < 18 need powder 19.5154
+delete speed < 19 need powder 18.2761
+delete speed < 20 need powder 17.5569
+delete speed < 21 need powder 17.1122
+delete speed < 22 need powder 16.8618
+need waste money 106486
+
+format
+2 5 8 13 17 126312
+18 95027
+19 55349
+20 34190
+21 19369
+22 7910
+23 2193
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 340664
+18 214352
+19 119325
+20 63976
+21 29786
+22 10417
+23 2507
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 18.1853
+all need powder 1.37699
+delete speed < 18 need powder 16.5458
+delete speed < 19 need powder 15.3124
+delete speed < 20 need powder 14.594
+delete speed < 21 need powder 14.1502
+delete speed < 22 need powder 13.8988
+need waste money 91413.1
+
+format
+2 5 9 11 17 146192
+18 87954
+19 55483
+20 34518
+21 19018
+22 7875
+23 2203
+24 336
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 353579
+18 207387
+19 119433
+20 63950
+21 29432
+22 10414
+23 2539
+24 336
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 21.1933
+all need powder 2.20283
+delete speed < 18 need powder 19.2953
+delete speed < 19 need powder 18.1535
+delete speed < 20 need powder 17.4332
+delete speed < 21 need powder 16.9851
+delete speed < 22 need powder 16.7382
+need waste money 106531
+
+format
+2 5 9 12 17 146959
+18 88527
+19 55252
+20 34126
+21 19506
+22 7910
+23 2291
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 354894
+18 207935
+19 119408
+20 64156
+21 30030
+22 10524
+23 2614
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 18.7708
+all need powder 1.53627
+delete speed < 18 need powder 16.8628
+delete speed < 19 need powder 15.7134
+delete speed < 20 need powder 14.9961
+delete speed < 21 need powder 14.553
+delete speed < 22 need powder 14.2998
+need waste money 94086.7
+
+format
+2 5 9 13 17 115896
+18 87829
+19 55639
+20 34232
+21 19090
+22 7828
+23 2157
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 323011
+18 207115
+19 119286
+20 63647
+21 29415
+22 10325
+23 2497
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 16.1069
+all need powder 0.805469
+delete speed < 18 need powder 14.6026
+delete speed < 19 need powder 13.4626
+delete speed < 20 need powder 12.7405
+delete speed < 21 need powder 12.2962
+delete speed < 22 need powder 12.0484
+need waste money 82665.4
+
+format
+2 5 9 14 17 86374
+18 65075
+19 55226
+20 34251
+21 19409
+22 8069
+23 2207
+24 275
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 270886
+18 184512
+19 119437
+20 64211
+21 29960
+22 10551
+23 2482
+24 275
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.7774
+all need powder 0.162837
+delete speed < 18 need powder 12.6559
+delete speed < 19 need powder 11.8109
+delete speed < 20 need powder 11.0939
+delete speed < 21 need powder 10.6491
+delete speed < 22 need powder 10.3971
+need waste money 74234.8
+
+format
+2 5 10 11 17 123694
+18 74346
+19 50244
+20 34368
+21 19226
+22 7852
+23 2149
+24 361
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 312240
+18 188546
+19 114200
+20 63956
+21 29588
+22 10362
+23 2510
+24 361
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 18.3579
+all need powder 1.42447
+delete speed < 18 need powder 16.7524
+delete speed < 19 need powder 15.7874
+delete speed < 20 need powder 15.1353
+delete speed < 21 need powder 14.6892
+delete speed < 22 need powder 14.4396
+need waste money 95276.2
+
+format
+2 5 10 12 17 124292
+18 74005
+19 50595
+20 34413
+21 19205
+22 7778
+23 2205
+24 337
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 312830
+18 188538
+19 114533
+20 63938
+21 29525
+22 10320
+23 2542
+24 337
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 15.9769
+all need powder 0.768555
+delete speed < 18 need powder 14.3633
+delete speed < 19 need powder 13.4026
+delete speed < 20 need powder 12.7457
+delete speed < 21 need powder 12.299
+delete speed < 22 need powder 12.0497
+need waste money 83106.7
+
+format
+2 5 10 13 17 101112
+18 74648
+19 50655
+20 34340
+21 19291
+22 7996
+23 2112
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 290476
+18 189364
+19 114716
+20 64061
+21 29721
+22 10430
+23 2434
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.9686
+all need powder 0.215349
+delete speed < 18 need powder 12.6557
+delete speed < 19 need powder 11.6865
+delete speed < 20 need powder 11.0287
+delete speed < 21 need powder 10.5829
+delete speed < 22 need powder 10.3324
+need waste money 74377.9
+
+format
+2 5 10 14 17 80236
+18 58545
+19 51019
+20 34407
+21 19198
+22 7899
+23 2155
+24 365
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 253824
+18 173588
+19 115043
+20 64024
+21 29617
+22 10419
+23 2520
+24 365
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.315
+all need powder -0.23769
+delete speed < 18 need powder 11.2735
+delete speed < 19 need powder 10.5136
+delete speed < 20 need powder 9.85138
+delete speed < 21 need powder 9.40478
+delete speed < 22 need powder 9.15559
+need waste money 68366
+
+format
+2 5 10 15 17 60823
+18 39823
+19 36463
+20 34592
+21 19162
+22 8000
+23 2173
+24 354
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 201390
+18 140567
+19 100744
+20 64281
+21 29689
+22 10527
+23 2527
+24 354
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.5895
+all need powder -0.712461
+delete speed < 18 need powder 9.79998
+delete speed < 19 need powder 9.28306
+delete speed < 20 need powder 8.80975
+delete speed < 21 need powder 8.36073
+delete speed < 22 need powder 8.11199
+need waste money 63045
+
+format
+2 6 8 11 17 158112
+18 89489
+19 53377
+20 33847
+21 19149
+22 8034
+23 2158
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 364485
+18 206373
+19 116884
+20 63507
+21 29660
+22 10511
+23 2477
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 23.1685
+all need powder 2.7465
+delete speed < 18 need powder 21.116
+delete speed < 19 need powder 19.9543
+delete speed < 20 need powder 19.2614
+delete speed < 21 need powder 18.822
+delete speed < 22 need powder 18.5734
+need waste money 115340
+
+format
+2 6 8 12 17 158969
+18 89947
+19 52936
+20 33379
+21 19256
+22 8051
+23 2184
+24 360
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 365082
+18 206113
+19 116166
+20 63230
+21 29851
+22 10595
+23 2544
+24 360
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 20.0869
+all need powder 1.89801
+delete speed < 18 need powder 18.0229
+delete speed < 19 need powder 16.8551
+delete speed < 20 need powder 16.1678
+delete speed < 21 need powder 15.7344
+delete speed < 22 need powder 15.4844
+need waste money 99636.8
+
+format
+2 6 8 13 17 120611
+18 89716
+19 52865
+20 33789
+21 19299
+22 7821
+23 2190
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 326640
+18 206029
+19 116313
+20 63448
+21 29659
+22 10360
+23 2539
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 16.7992
+all need powder 0.993101
+delete speed < 18 need powder 15.233
+delete speed < 19 need powder 14.068
+delete speed < 20 need powder 13.3816
+delete speed < 21 need powder 12.9428
+delete speed < 22 need powder 12.6922
+need waste money 85434.3
+
+format
+2 6 9 11 17 140128
+18 83590
+19 52958
+20 33549
+21 19283
+22 7817
+23 2250
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 339930
+18 199802
+19 116212
+20 63254
+21 29705
+22 10422
+23 2605
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 19.888
+all need powder 1.8447
+delete speed < 18 need powder 18.069
+delete speed < 19 need powder 16.9839
+delete speed < 20 need powder 16.2965
+delete speed < 21 need powder 15.861
+delete speed < 22 need powder 15.6107
+need waste money 100905
+
+format
+2 6 9 12 17 140583
+18 82750
+19 52779
+20 33851
+21 18992
+22 7846
+23 2109
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 339240
+18 198657
+19 115907
+20 63128
+21 29277
+22 10285
+23 2439
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 17.4442
+all need powder 1.17195
+delete speed < 18 need powder 15.6191
+delete speed < 19 need powder 14.5448
+delete speed < 20 need powder 13.8596
+delete speed < 21 need powder 13.4202
+delete speed < 22 need powder 13.1736
+need waste money 88515.6
+
+format
+2 6 9 13 17 111410
+18 82713
+19 52650
+20 33776
+21 19055
+22 8001
+23 2242
+24 296
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 310143
+18 198733
+19 116020
+20 63370
+21 29594
+22 10539
+23 2538
+24 296
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.9373
+all need powder 0.48306
+delete speed < 18 need powder 13.4911
+delete speed < 19 need powder 12.4174
+delete speed < 20 need powder 11.7339
+delete speed < 21 need powder 11.2955
+delete speed < 22 need powder 11.0481
+need waste money 77653.5
+
+format
+2 6 9 14 17 83882
+18 61908
+19 52986
+20 33882
+21 19134
+22 7958
+23 2111
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 262188
+18 178306
+19 116398
+20 63412
+21 29530
+22 10396
+23 2438
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.7852
+all need powder -0.108383
+delete speed < 18 need powder 11.6964
+delete speed < 19 need powder 10.8929
+delete speed < 20 need powder 10.2051
+delete speed < 21 need powder 9.76532
+delete speed < 22 need powder 9.51696
+need waste money 69857.3
+
+format
+2 6 10 11 17 121940
+18 71642
+19 49047
+20 33543
+21 19042
+22 7959
+23 2201
+24 303
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 305677
+18 183737
+19 112095
+20 63048
+21 29505
+22 10463
+23 2504
+24 303
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 17.5386
+all need powder 1.1999
+delete speed < 18 need powder 15.9561
+delete speed < 19 need powder 15.0263
+delete speed < 20 need powder 14.3898
+delete speed < 21 need powder 13.9544
+delete speed < 22 need powder 13.7073
+need waste money 91559
+
+format
+2 6 10 12 17 122279
+18 71694
+19 48821
+20 33725
+21 19440
+22 7927
+23 2145
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 306345
+18 184066
+19 112372
+20 63551
+21 29826
+22 10386
+23 2459
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 15.1573
+all need powder 0.542095
+delete speed < 18 need powder 13.5696
+delete speed < 19 need powder 12.6387
+delete speed < 20 need powder 12.0048
+delete speed < 21 need powder 11.5669
+delete speed < 22 need powder 11.3144
+need waste money 79406.8
+
+format
+2 6 10 13 17 98562
+18 71478
+19 48732
+20 33456
+21 19264
+22 7869
+23 2216
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 281892
+18 183330
+19 111852
+20 63120
+21 29664
+22 10400
+23 2531
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.1311
+all need powder -0.0132797
+delete speed < 18 need powder 11.8518
+delete speed < 19 need powder 10.924
+delete speed < 20 need powder 10.2915
+delete speed < 21 need powder 9.8572
+delete speed < 22 need powder 9.60715
+need waste money 70694.7
+
+format
+2 6 10 14 17 78401
+18 56574
+19 48599
+20 33536
+21 19089
+22 7996
+23 2195
+24 337
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 246727
+18 168326
+19 111752
+20 63153
+21 29617
+22 10528
+23 2532
+24 337
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 11.5469
+all need powder -0.450202
+delete speed < 18 need powder 10.529
+delete speed < 19 need powder 9.79449
+delete speed < 20 need powder 9.1635
+delete speed < 21 need powder 8.72808
+delete speed < 22 need powder 8.48024
+need waste money 64947.6
+
+format
+2 6 10 15 17 60798
+18 38987
+19 35660
+20 33763
+21 19353
+22 7962
+23 2241
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 199094
+18 138296
+19 99309
+20 63649
+21 29886
+22 10533
+23 2571
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.94838
+all need powder -0.889476
+delete speed < 18 need powder 9.15906
+delete speed < 19 need powder 8.6529
+delete speed < 20 need powder 8.18994
+delete speed < 21 need powder 7.7516
+delete speed < 22 need powder 7.50035
+need waste money 59970.7
+
+format
+2 6 11 11 17 107967
+18 56279
+19 39397
+20 30234
+21 19286
+22 7985
+23 2171
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 263674
+18 155707
+19 99428
+20 60031
+21 29797
+22 10511
+23 2526
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 15.3697
+all need powder 0.600997
+delete speed < 18 need powder 13.9679
+delete speed < 19 need powder 13.2372
+delete speed < 20 need powder 12.7257
+delete speed < 21 need powder 12.3332
+delete speed < 22 need powder 12.0828
+need waste money 83613.5
+
+format
+2 6 11 12 17 108418
+18 56476
+19 39357
+20 30270
+21 19152
+22 7892
+23 2199
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 264070
+18 155652
+19 99176
+20 59819
+21 29549
+22 10397
+23 2505
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.9988
+all need powder -0.0501743
+delete speed < 18 need powder 11.5914
+delete speed < 19 need powder 10.8583
+delete speed < 20 need powder 10.3474
+delete speed < 21 need powder 9.95441
+delete speed < 22 need powder 9.70579
+need waste money 71502.6
+
+format
+2 6 11 13 17 85429
+18 56652
+19 39378
+20 30395
+21 19345
+22 7854
+23 2314
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 241706
+18 156277
+19 99625
+20 60247
+21 29852
+22 10507
+23 2653
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 11.0352
+all need powder -0.588922
+delete speed < 18 need powder 9.92652
+delete speed < 19 need powder 9.19131
+delete speed < 20 need powder 8.68027
+delete speed < 21 need powder 8.28581
+delete speed < 22 need powder 8.03476
+need waste money 63013.9
+
+format
+2 6 11 14 17 71352
+18 45656
+19 39156
+20 30070
+21 19201
+22 7845
+23 2246
+24 338
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 215864
+18 144512
+19 98856
+20 59700
+21 29630
+22 10429
+23 2584
+24 338
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.91293
+all need powder -0.89831
+delete speed < 18 need powder 8.9868
+delete speed < 19 need powder 8.39419
+delete speed < 20 need powder 7.88595
+delete speed < 21 need powder 7.49565
+delete speed < 22 need powder 7.24643
+need waste money 58996.6
+
+format
+2 6 11 15 17 60792
+18 34500
+19 30651
+20 30484
+21 19116
+22 8015
+23 2202
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 186109
+18 125317
+19 90817
+20 60166
+21 29682
+22 10566
+23 2551
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.90808
+all need powder -1.17547
+delete speed < 18 need powder 8.11885
+delete speed < 19 need powder 7.67095
+delete speed < 20 need powder 7.27303
+delete speed < 21 need powder 6.87727
+delete speed < 22 need powder 6.6291
+need waste money 55830.6
+
+format
+2 6 11 16 17 58700
+18 21083
+19 17830
+20 20341
+21 19003
+22 8019
+23 2198
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 147507
+18 88807
+19 67724
+20 49894
+21 29553
+22 10550
+23 2531
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.68185
+all need powder -1.51304
+delete speed < 18 need powder 6.9197
+delete speed < 19 need powder 6.64596
+delete speed < 20 need powder 6.41446
+delete speed < 21 need powder 6.15035
+delete speed < 22 need powder 5.90362
+need waste money 52130.2
+
+format
+2 7 8 11 17 141911
+18 73395
+19 42068
+20 28721
+21 17885
+22 7875
+23 2124
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 314326
+18 172415
+19 99020
+20 56952
+21 28231
+22 10346
+23 2471
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 18.9569
+all need powder 1.58788
+delete speed < 18 need powder 17.1146
+delete speed < 19 need powder 16.1617
+delete speed < 20 need powder 15.6156
+delete speed < 21 need powder 15.2427
+delete speed < 22 need powder 15.0106
+need waste money 97582.5
+
+format
+2 7 8 12 17 142681
+18 73992
+19 42122
+20 28711
+21 18175
+22 7753
+23 2202
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 315942
+18 173261
+19 99269
+20 57147
+21 28436
+22 10261
+23 2508
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 16.6018
+all need powder 0.940371
+delete speed < 18 need powder 14.7495
+delete speed < 19 need powder 13.789
+delete speed < 20 need powder 13.2421
+delete speed < 21 need powder 12.8694
+delete speed < 22 need powder 12.6335
+need waste money 85500.9
+
+format
+2 7 8 13 17 107433
+18 74537
+19 42005
+20 28678
+21 17981
+22 7855
+23 2280
+24 326
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 281095
+18 173662
+19 99125
+20 57120
+21 28442
+22 10461
+23 2606
+24 326
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.5543
+all need powder 0.102222
+delete speed < 18 need powder 12.1596
+delete speed < 19 need powder 11.1919
+delete speed < 20 need powder 10.6466
+delete speed < 21 need powder 10.2743
+delete speed < 22 need powder 10.0408
+need waste money 72287.9
+
+format
+2 7 9 11 17 125628
+18 67626
+19 41771
+20 29079
+21 18091
+22 7991
+23 2216
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 292733
+18 167105
+19 99479
+20 57708
+21 28629
+22 10538
+23 2547
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 15.8292
+all need powder 0.728761
+delete speed < 18 need powder 14.1985
+delete speed < 19 need powder 13.3207
+delete speed < 20 need powder 12.7786
+delete speed < 21 need powder 12.4011
+delete speed < 22 need powder 12.1663
+need waste money 83690.4
+
+format
+2 7 9 12 17 125081
+18 67732
+19 42079
+20 28673
+21 17981
+22 7853
+23 2164
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 291882
+18 166801
+19 99069
+20 56990
+21 28317
+22 10336
+23 2483
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.0626
+all need powder 0.242033
+delete speed < 18 need powder 12.4387
+delete speed < 19 need powder 11.5594
+delete speed < 20 need powder 11.0131
+delete speed < 21 need powder 10.6409
+delete speed < 22 need powder 10.4075
+need waste money 74727.2
+
+format
+2 7 9 13 17 98436
+18 67615
+19 42235
+20 29406
+21 18114
+22 7983
+23 2256
+24 350
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 266395
+18 167959
+19 100344
+20 58109
+21 28703
+22 10589
+23 2606
+24 350
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 11.7837
+all need powder -0.383697
+delete speed < 18 need powder 10.5061
+delete speed < 19 need powder 9.62843
+delete speed < 20 need powder 9.08024
+delete speed < 21 need powder 8.69856
+delete speed < 22 need powder 8.46345
+need waste money 64803.3
+
+format
+2 7 9 14 17 76412
+18 50826
+19 42040
+20 29007
+21 17890
+22 8048
+23 2172
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 226720
+18 150308
+19 99482
+20 57442
+21 28435
+22 10545
+23 2497
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.0315
+all need powder -0.866782
+delete speed < 18 need powder 9.0394
+delete speed < 19 need powder 8.37951
+delete speed < 20 need powder 7.8337
+delete speed < 21 need powder 7.4571
+delete speed < 22 need powder 7.22483
+need waste money 58535.6
+
+format
+2 7 10 11 17 113489
+18 60404
+19 39124
+20 28749
+21 17975
+22 7895
+23 2160
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 270107
+18 156618
+19 96214
+20 57090
+21 28341
+22 10366
+23 2471
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.3048
+all need powder 0.31027
+delete speed < 18 need powder 12.8319
+delete speed < 19 need powder 12.048
+delete speed < 20 need powder 11.5402
+delete speed < 21 need powder 11.1671
+delete speed < 22 need powder 10.9338
+need waste money 77679.3
+
+format
+2 7 10 12 17 113068
+18 60679
+19 39371
+20 29116
+21 18151
+22 7978
+23 2140
+24 363
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 270866
+18 157798
+19 97119
+20 57748
+21 28632
+22 10481
+23 2503
+24 363
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.6063
+all need powder -0.158709
+delete speed < 18 need powder 11.1384
+delete speed < 19 need powder 10.3506
+delete speed < 20 need powder 9.83942
+delete speed < 21 need powder 9.46141
+delete speed < 22 need powder 9.22575
+need waste money 68937.7
+
+format
+2 7 10 13 17 89834
+18 60713
+19 39118
+20 28986
+21 17860
+22 7948
+23 2286
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 247092
+18 157258
+19 96545
+20 57427
+21 28441
+22 10581
+23 2633
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.5967
+all need powder -0.711378
+delete speed < 18 need powder 9.43034
+delete speed < 19 need powder 8.64209
+delete speed < 20 need powder 8.13421
+delete speed < 21 need powder 7.75788
+delete speed < 22 need powder 7.526
+need waste money 60271.9
+
+format
+2 7 10 14 17 72976
+18 47260
+19 39017
+20 28828
+21 18137
+22 7909
+23 2190
+24 318
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 216635
+18 143659
+19 96399
+20 57382
+21 28554
+22 10417
+23 2508
+24 318
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.24268
+all need powder -1.08382
+delete speed < 18 need powder 8.29519
+delete speed < 19 need powder 7.68158
+delete speed < 20 need powder 7.175
+delete speed < 21 need powder 6.8007
+delete speed < 22 need powder 6.56522
+need waste money 55417.6
+
+format
+2 7 10 15 17 60082
+18 34462
+19 29988
+20 29001
+21 18045
+22 8060
+23 2150
+24 351
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 182139
+18 122057
+19 87595
+20 57607
+21 28606
+22 10561
+23 2501
+24 351
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.08256
+all need powder -1.40271
+delete speed < 18 need powder 7.3025
+delete speed < 19 need powder 6.85506
+delete speed < 20 need powder 6.46572
+delete speed < 21 need powder 6.08919
+delete speed < 22 need powder 5.85491
+need waste money 51793.2
+
+format
+2 7 11 11 17 105363
+18 51905
+19 34073
+20 27021
+21 17903
+22 7961
+23 2178
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 246727
+18 141364
+19 89459
+20 55386
+21 28365
+22 10462
+23 2501
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.1022
+all need powder -0.0210897
+delete speed < 18 need powder 11.7346
+delete speed < 19 need powder 11.0609
+delete speed < 20 need powder 10.6186
+delete speed < 21 need powder 10.2679
+delete speed < 22 need powder 10.0355
+need waste money 73250.6
+
+format
+2 7 11 12 17 105553
+18 51613
+19 34035
+20 27209
+21 18183
+22 8068
+23 2156
+24 342
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 247159
+18 141606
+19 89993
+20 55958
+21 28749
+22 10566
+23 2498
+24 342
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 11.3982
+all need powder -0.4891
+delete speed < 18 need powder 10.0283
+delete speed < 19 need powder 9.35852
+delete speed < 20 need powder 8.91682
+delete speed < 21 need powder 8.56371
+delete speed < 22 need powder 8.32774
+need waste money 64550.2
+
+format
+2 7 11 13 17 83027
+18 51222
+19 34163
+20 26929
+21 18068
+22 7865
+23 2170
+24 360
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 223804
+18 140777
+19 89555
+20 55392
+21 28463
+22 10395
+23 2530
+24 360
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.4007
+all need powder -1.04
+delete speed < 18 need powder 8.3228
+delete speed < 19 need powder 7.65782
+delete speed < 20 need powder 7.2143
+delete speed < 21 need powder 6.86469
+delete speed < 22 need powder 6.63013
+need waste money 55925.7
+
+format
+2 7 11 14 17 68851
+18 41220
+19 33783
+20 26746
+21 17736
+22 7955
+23 2176
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 198781
+18 129930
+19 88710
+20 54927
+21 28181
+22 10445
+23 2490
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.32257
+all need powder -1.33658
+delete speed < 18 need powder 7.42869
+delete speed < 19 need powder 6.89353
+delete speed < 20 need powder 6.45493
+delete speed < 21 need powder 6.1077
+delete speed < 22 need powder 5.87743
+need waste money 52085.2
+
+format
+2 7 11 15 17 60147
+18 32145
+19 27287
+20 27059
+21 17851
+22 7976
+23 2178
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 174992
+18 114845
+19 82700
+20 55413
+21 28354
+22 10503
+23 2527
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.5111
+all need powder -1.55978
+delete speed < 18 need powder 6.7302
+delete speed < 19 need powder 6.31286
+delete speed < 20 need powder 5.95859
+delete speed < 21 need powder 5.60728
+delete speed < 22 need powder 5.37552
+need waste money 49516.9
+
+format
+2 7 11 16 17 58671
+18 21007
+19 16017
+20 18830
+21 18107
+22 7890
+23 2209
+24 346
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 143077
+18 84406
+19 63399
+20 47382
+21 28552
+22 10445
+23 2555
+24 346
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.47954
+all need powder -1.84272
+delete speed < 18 need powder 5.71799
+delete speed < 19 need powder 5.44531
+delete speed < 20 need powder 5.23741
+delete speed < 21 need powder 4.99299
+delete speed < 22 need powder 4.75796
+need waste money 46389
+
+format
+2 7 12 12 17 98752
+18 40034
+19 20576
+20 18987
+21 14942
+22 7932
+23 2119
+24 361
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 203703
+18 104951
+19 64917
+20 44341
+21 25354
+22 10412
+23 2480
+24 361
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.44271
+all need powder -1.02824
+delete speed < 18 need powder 8.16073
+delete speed < 19 need powder 7.64102
+delete speed < 20 need powder 7.3739
+delete speed < 21 need powder 7.12742
+delete speed < 22 need powder 6.93345
+need waste money 57724.5
+
+format
+2 7 12 13 17 76241
+18 40001
+19 20799
+20 18655
+21 14881
+22 7871
+23 2215
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 180996
+18 104755
+19 64754
+20 43955
+21 25300
+22 10419
+23 2548
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.47375
+all need powder -1.5708
+delete speed < 18 need powder 6.48369
+delete speed < 19 need powder 5.96424
+delete speed < 20 need powder 5.69415
+delete speed < 21 need powder 5.45189
+delete speed < 22 need powder 5.25865
+need waste money 49202.3
+
+format
+2 7 12 14 17 63333
+18 29869
+19 20400
+20 18749
+21 15147
+22 7830
+23 2232
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 157887
+18 94554
+19 64685
+20 44285
+21 25536
+22 10389
+23 2559
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.44014
+all need powder -1.85432
+delete speed < 18 need powder 5.61787
+delete speed < 19 need powder 5.23007
+delete speed < 20 need powder 4.96521
+delete speed < 21 need powder 4.72179
+delete speed < 22 need powder 4.52513
+need waste money 45463.8
+
+format
+2 7 12 15 17 59403
+18 26026
+19 17639
+20 19242
+21 14841
+22 7938
+23 2247
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 147660
+18 88257
+19 62231
+20 44592
+21 25350
+22 10509
+23 2571
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.09506
+all need powder -1.94902
+delete speed < 18 need powder 5.32386
+delete speed < 19 need powder 4.98598
+delete speed < 20 need powder 4.75698
+delete speed < 21 need powder 4.50717
+delete speed < 22 need powder 4.3145
+need waste money 44386.3
+
+format
+2 7 12 16 17 58446
+18 20818
+19 12077
+20 14553
+21 14911
+22 7891
+23 2146
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 131182
+18 72736
+19 51918
+20 39841
+21 25288
+22 10377
+23 2486
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.56607
+all need powder -2.09428
+delete speed < 18 need powder 4.80735
+delete speed < 19 need powder 4.5371
+delete speed < 20 need powder 4.38032
+delete speed < 21 need powder 4.1914
+delete speed < 22 need powder 3.99783
+need waste money 42795.8
+
+format
+2 7 12 17 17 58619
+18 19742
+19 4499
+20 6969
+21 9367
+22 7884
+23 2222
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 109651
+18 51032
+19 31290
+20 26791
+21 19822
+22 10455
+23 2571
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.86669
+all need powder -2.28664
+delete speed < 18 need powder 4.10571
+delete speed < 19 need powder 3.84943
+delete speed < 20 need powder 3.79102
+delete speed < 21 need powder 3.70055
+delete speed < 22 need powder 3.57896
+need waste money 40650.8
+
+format
+3 5 8 11 17 139199
+18 76725
+19 41969
+20 27606
+21 17077
+22 7480
+23 2191
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 312558
+18 173359
+19 96634
+20 54665
+21 27059
+22 9982
+23 2502
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 17.429
+all need powder 1.16804
+delete speed < 18 need powder 15.622
+delete speed < 19 need powder 14.626
+delete speed < 20 need powder 14.0811
+delete speed < 21 need powder 13.7228
+delete speed < 22 need powder 13.5011
+need waste money 90582.1
+
+format
+3 5 8 12 17 139042
+18 76983
+19 42190
+20 27439
+21 16763
+22 7521
+23 2187
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 312470
+18 173428
+19 96445
+20 54255
+21 26816
+22 10053
+23 2532
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.9798
+all need powder 0.492849
+delete speed < 18 need powder 13.1742
+delete speed < 19 need powder 12.1745
+delete speed < 20 need powder 11.6267
+delete speed < 21 need powder 11.2704
+delete speed < 22 need powder 11.0527
+need waste money 78147.5
+
+format
+3 5 8 13 17 105674
+18 76497
+19 42033
+20 27648
+21 16906
+22 7477
+23 2130
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 278698
+18 173024
+19 96527
+20 54494
+21 26846
+22 9940
+23 2463
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.0879
+all need powder -0.300639
+delete speed < 18 need powder 10.7161
+delete speed < 19 need powder 9.7231
+delete speed < 20 need powder 9.17746
+delete speed < 21 need powder 8.81855
+delete speed < 22 need powder 8.59909
+need waste money 65668.3
+
+format
+3 5 9 11 17 121631
+18 70046
+19 42259
+20 27619
+21 16897
+22 7587
+23 2201
+24 298
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 288538
+18 166907
+19 96861
+20 54602
+21 26983
+22 10086
+23 2499
+24 298
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.165
+all need powder 0.269525
+delete speed < 18 need powder 12.5858
+delete speed < 19 need powder 11.6763
+delete speed < 20 need powder 11.1276
+delete speed < 21 need powder 10.769
+delete speed < 22 need powder 10.5496
+need waste money 76163.2
+
+format
+3 5 9 12 17 121393
+18 70184
+19 42408
+20 27445
+21 16633
+22 7365
+23 2155
+24 294
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 287877
+18 166484
+19 96300
+20 53892
+21 26447
+22 9814
+23 2449
+24 294
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.3721
+all need powder -0.22171
+delete speed < 18 need powder 10.7965
+delete speed < 19 need powder 9.88559
+delete speed < 20 need powder 9.33517
+delete speed < 21 need powder 8.97896
+delete speed < 22 need powder 8.76307
+need waste money 67086.3
+
+format
+3 5 9 13 17 97141
+18 70136
+19 42155
+20 27647
+21 16823
+22 7475
+23 2183
+24 358
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 263918
+18 166777
+19 96641
+20 54486
+21 26839
+22 10016
+23 2541
+24 358
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.2619
+all need powder -0.80364
+delete speed < 18 need powder 9.00068
+delete speed < 19 need powder 8.09004
+delete speed < 20 need powder 7.5427
+delete speed < 21 need powder 7.18373
+delete speed < 22 need powder 6.96531
+need waste money 57904.5
+
+format
+3 5 9 14 17 73267
+18 51934
+19 42611
+20 27676
+21 16925
+22 7403
+23 2158
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 222280
+18 149013
+19 97079
+20 54468
+21 26792
+22 9867
+23 2464
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.39003
+all need powder -1.3184
+delete speed < 18 need powder 7.43872
+delete speed < 19 need powder 6.7644
+delete speed < 20 need powder 6.21113
+delete speed < 21 need powder 5.85178
+delete speed < 22 need powder 5.63203
+need waste money 51137.6
+
+format
+3 5 10 11 17 106464
+18 60923
+19 38818
+20 27471
+21 16927
+22 7573
+23 2146
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 260646
+18 154182
+19 93259
+20 54441
+21 26970
+22 10043
+23 2470
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.2232
+all need powder -0.263274
+delete speed < 18 need powder 10.8412
+delete speed < 19 need powder 10.0504
+delete speed < 20 need powder 9.54651
+delete speed < 21 need powder 9.18991
+delete speed < 22 need powder 8.97019
+need waste money 68418.8
+
+format
+3 5 10 12 17 105694
+18 60991
+19 38606
+20 27368
+21 16810
+22 7414
+23 2202
+24 317
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 259402
+18 153708
+19 92717
+20 54111
+21 26743
+22 9933
+23 2519
+24 317
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.4518
+all need powder -0.750922
+delete speed < 18 need powder 9.07963
+delete speed < 19 need powder 8.28783
+delete speed < 20 need powder 7.78663
+delete speed < 21 need powder 7.43133
+delete speed < 22 need powder 7.2131
+need waste money 59490.3
+
+format
+3 5 10 13 17 86358
+18 60851
+19 38669
+20 27950
+21 17025
+22 7535
+23 2235
+24 362
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 240985
+18 154627
+19 93776
+20 55107
+21 27157
+22 10132
+23 2597
+24 362
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.75695
+all need powder -1.21582
+delete speed < 18 need powder 7.63616
+delete speed < 19 need powder 6.84642
+delete speed < 20 need powder 6.34456
+delete speed < 21 need powder 5.98182
+delete speed < 22 need powder 5.76086
+need waste money 52086.4
+
+format
+3 5 10 14 17 68361
+18 47685
+19 38601
+20 27425
+21 17201
+22 7442
+23 2165
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 209202
+18 140841
+19 93156
+20 54555
+21 27130
+22 9929
+23 2487
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.3529
+all need powder -1.60366
+delete speed < 18 need powder 6.46526
+delete speed < 19 need powder 5.8461
+delete speed < 20 need powder 5.34488
+delete speed < 21 need powder 4.98878
+delete speed < 22 need powder 4.76543
+need waste money 47037.1
+
+format
+3 5 10 15 17 54879
+18 34402
+19 28762
+20 27610
+21 17026
+22 7659
+23 2112
+24 346
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 172796
+18 117917
+19 83515
+20 54753
+21 27143
+22 10117
+23 2458
+24 346
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.14067
+all need powder -1.93581
+delete speed < 18 need powder 5.42836
+delete speed < 19 need powder 4.98184
+delete speed < 20 need powder 4.60851
+delete speed < 21 need powder 4.25015
+delete speed < 22 need powder 4.02915
+need waste money 43272.2
+
+format
+3 6 8 11 17 137873
+18 76589
+19 42105
+20 27508
+21 16889
+22 7429
+23 2167
+24 369
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 310929
+18 173056
+19 96467
+20 54362
+21 26854
+22 9965
+23 2536
+24 369
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 17.27
+all need powder 1.12397
+delete speed < 18 need powder 15.48
+delete speed < 19 need powder 14.4857
+delete speed < 20 need powder 13.9391
+delete speed < 21 need powder 13.582
+delete speed < 22 need powder 13.3627
+need waste money 89903.6
+
+format
+3 6 8 12 17 138156
+18 76439
+19 42080
+20 27640
+21 16834
+22 7399
+23 2104
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 310963
+18 172807
+19 96368
+20 54288
+21 26648
+22 9814
+23 2415
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.8343
+all need powder 0.454221
+delete speed < 18 need powder 13.0408
+delete speed < 19 need powder 12.0484
+delete speed < 20 need powder 11.5021
+delete speed < 21 need powder 11.1433
+delete speed < 22 need powder 10.9247
+need waste money 77508.8
+
+format
+3 6 8 13 17 105258
+18 76245
+19 42506
+20 27312
+21 17093
+22 7464
+23 2148
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 278348
+18 173090
+19 96845
+20 54339
+21 27027
+22 9934
+23 2470
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 11.973
+all need powder -0.333869
+delete speed < 18 need powder 10.6062
+delete speed < 19 need powder 9.61606
+delete speed < 20 need powder 9.06408
+delete speed < 21 need powder 8.70941
+delete speed < 22 need powder 8.48745
+need waste money 65094.2
+
+format
+3 6 9 11 17 120804
+18 69486
+19 41831
+20 27399
+21 17067
+22 7420
+23 2140
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 286461
+18 165657
+19 96171
+20 54340
+21 26941
+22 9874
+23 2454
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 14.0225
+all need powder 0.231261
+delete speed < 18 need powder 12.4543
+delete speed < 19 need powder 11.5523
+delete speed < 20 need powder 11.0092
+delete speed < 21 need powder 10.6535
+delete speed < 22 need powder 10.432
+need waste money 75582.8
+
+format
+3 6 9 12 17 121140
+18 69549
+19 42015
+20 27664
+21 16829
+22 7422
+23 2095
+24 316
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 287030
+18 165890
+19 96341
+20 54326
+21 26662
+22 9833
+23 2411
+24 316
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.2602
+all need powder -0.252612
+delete speed < 18 need powder 10.6878
+delete speed < 19 need powder 9.78511
+delete speed < 20 need powder 9.23978
+delete speed < 21 need powder 8.88071
+delete speed < 22 need powder 8.66228
+need waste money 66581.7
+
+format
+3 6 9 13 17 97028
+18 69474
+19 42343
+20 27596
+21 17119
+22 7520
+23 2082
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 263486
+18 166458
+19 96984
+20 54641
+21 27045
+22 9926
+23 2406
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.1482
+all need powder -0.834576
+delete speed < 18 need powder 8.88849
+delete speed < 19 need powder 7.98652
+delete speed < 20 need powder 7.43678
+delete speed < 21 need powder 7.07851
+delete speed < 22 need powder 6.85626
+need waste money 57391.8
+
+format
+3 6 9 14 17 73064
+18 52128
+19 42016
+20 27358
+21 16980
+22 7423
+23 2157
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 221455
+18 148391
+19 96263
+20 54247
+21 26889
+22 9909
+23 2486
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.29671
+all need powder -1.34311
+delete speed < 18 need powder 7.34829
+delete speed < 19 need powder 6.67162
+delete speed < 20 need powder 6.12622
+delete speed < 21 need powder 5.77109
+delete speed < 22 need powder 5.55068
+need waste money 50714.4
+
+format
+3 6 10 11 17 106337
+18 61000
+19 38704
+20 27361
+21 16927
+22 7484
+23 2198
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 260339
+18 154002
+19 93002
+20 54298
+21 26937
+22 10010
+23 2526
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 12.1581
+all need powder -0.282081
+delete speed < 18 need powder 10.7774
+delete speed < 19 need powder 9.98546
+delete speed < 20 need powder 9.48296
+delete speed < 21 need powder 9.12772
+delete speed < 22 need powder 8.90795
+need waste money 68115
+
+format
+3 6 10 12 17 105788
+18 61163
+19 38677
+20 27632
+21 16873
+22 7377
+23 2281
+24 356
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 260147
+18 154359
+19 93196
+20 54519
+21 26887
+22 10014
+23 2637
+24 356
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.4059
+all need powder -0.763513
+delete speed < 18 need powder 9.03257
+delete speed < 19 need powder 8.23854
+delete speed < 20 need powder 7.73643
+delete speed < 21 need powder 7.3777
+delete speed < 22 need powder 7.15865
+need waste money 59208.1
+
+format
+3 6 10 13 17 86459
+18 60763
+19 38805
+20 27632
+21 17011
+22 7633
+23 2246
+24 326
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 240875
+18 154416
+19 93653
+20 54848
+21 27216
+22 10205
+23 2572
+24 326
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.69229
+all need powder -1.2361
+delete speed < 18 need powder 7.56945
+delete speed < 19 need powder 6.78033
+delete speed < 20 need powder 6.27637
+delete speed < 21 need powder 5.91752
+delete speed < 22 need powder 5.6966
+need waste money 51752.2
+
+format
+3 6 10 14 17 68426
+18 46935
+19 38414
+20 27649
+21 16872
+22 7498
+23 2215
+24 321
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 208330
+18 139904
+19 92969
+20 54555
+21 26906
+22 10034
+23 2536
+24 321
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.27553
+all need powder -1.62307
+delete speed < 18 need powder 6.38754
+delete speed < 19 need powder 5.77845
+delete speed < 20 need powder 5.27994
+delete speed < 21 need powder 4.92113
+delete speed < 22 need powder 4.70218
+need waste money 46699.2
+
+format
+3 6 10 15 17 55069
+18 34276
+19 28645
+20 27655
+21 16847
+22 7472
+23 2117
+24 318
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 172399
+18 117330
+19 83054
+20 54409
+21 26754
+22 9907
+23 2435
+24 318
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.08457
+all need powder -1.95206
+delete speed < 18 need powder 5.3696
+delete speed < 19 need powder 4.92459
+delete speed < 20 need powder 4.55268
+delete speed < 21 need powder 4.19363
+delete speed < 22 need powder 3.97491
+need waste money 42991.8
+
+format
+3 6 11 11 17 97595
+18 50863
+19 32753
+20 25472
+21 16946
+22 7503
+23 2273
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 233750
+18 136155
+19 85292
+20 52539
+21 27067
+22 10121
+23 2618
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.7841
+all need powder -0.6584
+delete speed < 18 need powder 9.5174
+delete speed < 19 need powder 8.85725
+delete speed < 20 need powder 8.43215
+delete speed < 21 need powder 8.10155
+delete speed < 22 need powder 7.88161
+need waste money 63099.3
+
+format
+3 6 11 12 17 97365
+18 50603
+19 32829
+20 25112
+21 16806
+22 7378
+23 2204
+24 332
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 232629
+18 135264
+19 84661
+20 51832
+21 26720
+22 9914
+23 2536
+24 332
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.02509
+all need powder -1.14228
+delete speed < 18 need powder 7.76139
+delete speed < 19 need powder 7.10461
+delete speed < 20 need powder 6.67852
+delete speed < 21 need powder 6.35259
+delete speed < 22 need powder 6.13446
+need waste money 54197.3
+
+format
+3 6 11 13 17 77885
+18 51012
+19 32551
+20 24937
+21 16951
+22 7512
+23 2210
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 213372
+18 135487
+19 84475
+20 51924
+21 26987
+22 10036
+23 2524
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.33403
+all need powder -1.60779
+delete speed < 18 need powder 6.32305
+delete speed < 19 need powder 5.66089
+delete speed < 20 need powder 5.23836
+delete speed < 21 need powder 4.91467
+delete speed < 22 need powder 4.69464
+need waste money 46855.2
+
+format
+3 6 11 14 17 64526
+18 40645
+19 32539
+20 25230
+21 16786
+22 7407
+23 2244
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 189704
+18 125178
+19 84533
+20 51994
+21 26764
+22 9978
+23 2571
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.26799
+all need powder -1.90053
+delete speed < 18 need powder 5.43053
+delete speed < 19 need powder 4.90302
+delete speed < 20 need powder 4.48071
+delete speed < 21 need powder 4.15326
+delete speed < 22 need powder 3.9354
+need waste money 42998.1
+
+format
+3 6 11 15 17 55349
+18 31138
+19 25818
+20 25015
+21 16948
+22 7536
+23 2269
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 164404
+18 109055
+19 77917
+20 52099
+21 27084
+22 10136
+23 2600
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.4252
+all need powder -2.13281
+delete speed < 18 need powder 4.70673
+delete speed < 19 need powder 4.30254
+delete speed < 20 need powder 3.96741
+delete speed < 21 need powder 3.6427
+delete speed < 22 need powder 3.4227
+need waste money 40388.7
+
+format
+3 6 11 16 17 53942
+18 20841
+19 15175
+20 17699
+21 16947
+22 7458
+23 2126
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 134513
+18 80571
+19 59730
+20 44555
+21 26856
+22 9909
+23 2451
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.46803
+all need powder -2.39639
+delete speed < 18 need powder 3.76774
+delete speed < 19 need powder 3.49717
+delete speed < 20 need powder 3.30017
+delete speed < 21 need powder 3.07039
+delete speed < 22 need powder 2.85038
+need waste money 37477.3
+
+format
+3 7 8 11 17 130270
+18 68201
+19 35992
+20 25110
+21 16316
+22 7560
+23 2214
+24 334
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 285997
+18 155727
+19 87526
+20 51534
+21 26424
+22 10108
+23 2548
+24 334
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 15.1012
+all need powder 0.527408
+delete speed < 18 need powder 13.41
+delete speed < 19 need powder 12.5245
+delete speed < 20 need powder 12.0572
+delete speed < 21 need powder 11.7312
+delete speed < 22 need powder 11.5194
+need waste money 80709.7
+
+format
+3 7 8 12 17 130641
+18 68443
+19 36164
+20 25070
+21 16376
+22 7456
+23 2228
+24 332
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 286710
+18 156069
+19 87626
+20 51462
+21 26392
+22 10016
+23 2560
+24 332
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 13.0458
+all need powder -0.0377009
+delete speed < 18 need powder 11.3497
+delete speed < 19 need powder 10.4612
+delete speed < 20 need powder 9.99167
+delete speed < 21 need powder 9.6662
+delete speed < 22 need powder 9.45359
+need waste money 70197.3
+
+format
+3 7 8 13 17 98499
+18 68545
+19 36396
+20 24898
+21 16405
+22 7257
+23 2113
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 254441
+18 155942
+19 87397
+20 51001
+21 26103
+22 9698
+23 2441
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.2777
+all need powder -0.797774
+delete speed < 18 need powder 8.99924
+delete speed < 19 need powder 8.10959
+delete speed < 20 need powder 7.6372
+delete speed < 21 need powder 7.31404
+delete speed < 22 need powder 7.10112
+need waste money 58241.1
+
+format
+3 7 9 11 17 113173
+18 62208
+19 36399
+20 25057
+21 16153
+22 7445
+23 2201
+24 354
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 262990
+18 149817
+19 87609
+20 51210
+21 26153
+22 10000
+23 2555
+24 354
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 11.941
+all need powder -0.340602
+delete speed < 18 need powder 10.472
+delete speed < 19 need powder 9.66455
+delete speed < 20 need powder 9.19208
+delete speed < 21 need powder 8.86684
+delete speed < 22 need powder 8.65717
+need waste money 66706.8
+
+format
+3 7 9 12 17 113109
+18 61780
+19 36457
+20 25172
+21 16616
+22 7436
+23 2269
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 263166
+18 150057
+19 88277
+20 51820
+21 26648
+22 10032
+23 2596
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.493
+all need powder -0.738258
+delete speed < 18 need powder 9.02505
+delete speed < 19 need powder 8.22326
+delete speed < 20 need powder 7.75011
+delete speed < 21 need powder 7.42342
+delete speed < 22 need powder 7.20777
+need waste money 59332.3
+
+format
+3 7 9 13 17 89581
+18 61451
+19 36556
+20 24812
+21 16313
+22 7437
+23 2186
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 238651
+18 149070
+19 87619
+20 51063
+21 26251
+22 9938
+23 2501
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.46752
+all need powder -1.29629
+delete speed < 18 need powder 7.30464
+delete speed < 19 need powder 6.50693
+delete speed < 20 need powder 6.03238
+delete speed < 21 need powder 5.71029
+delete speed < 22 need powder 5.49853
+need waste money 50641.6
+
+format
+3 7 9 14 17 69176
+18 46176
+19 36723
+20 24947
+21 16204
+22 7679
+23 2156
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 203392
+18 134216
+19 88040
+20 51317
+21 26370
+22 10166
+23 2487
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.87329
+all need powder -1.73488
+delete speed < 18 need powder 5.97525
+delete speed < 19 need powder 5.3758
+delete speed < 20 need powder 4.89906
+delete speed < 21 need powder 4.5752
+delete speed < 22 need powder 4.36484
+need waste money 44842.9
+
+format
+3 7 10 11 17 101548
+18 54573
+19 34190
+20 24971
+21 16429
+22 7450
+23 2207
+24 365
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 241733
+18 140185
+19 85612
+20 51422
+21 26451
+22 10022
+23 2572
+24 365
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.4891
+all need powder -0.739538
+delete speed < 18 need powder 9.17108
+delete speed < 19 need powder 8.46278
+delete speed < 20 need powder 8.01904
+delete speed < 21 need powder 7.69494
+delete speed < 22 need powder 7.48171
+need waste money 60947.5
+
+format
+3 7 10 12 17 101648
+18 54774
+19 33565
+20 25077
+21 16313
+22 7643
+23 2277
+24 348
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 241645
+18 139997
+19 85223
+20 51658
+21 26581
+22 10268
+23 2625
+24 348
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.06977
+all need powder -1.13089
+delete speed < 18 need powder 7.75017
+delete speed < 19 need powder 7.03909
+delete speed < 20 need powder 6.60335
+delete speed < 21 need powder 6.2778
+delete speed < 22 need powder 6.06602
+need waste money 53740.3
+
+format
+3 7 10 13 17 81808
+18 54611
+19 33543
+20 25028
+21 16220
+22 7647
+23 2119
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 221316
+18 139508
+19 84897
+20 51354
+21 26326
+22 10106
+23 2459
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.34395
+all need powder -1.60549
+delete speed < 18 need powder 6.28191
+delete speed < 19 need powder 5.57294
+delete speed < 20 need powder 5.13748
+delete speed < 21 need powder 4.81257
+delete speed < 22 need powder 4.602
+need waste money 46295.6
+
+format
+3 7 10 14 17 65594
+18 42426
+19 33792
+20 25073
+21 16192
+22 7388
+23 2215
+24 337
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 193017
+18 127423
+19 84997
+20 51205
+21 26132
+22 9940
+23 2552
+24 337
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.0834
+all need powder -1.95196
+delete speed < 18 need powder 5.2319
+delete speed < 19 need powder 4.68115
+delete speed < 20 need powder 4.24249
+delete speed < 21 need powder 3.91701
+delete speed < 22 need powder 3.70681
+need waste money 41750.9
+
+format
+3 7 10 15 17 54952
+18 32066
+19 25362
+20 24969
+21 16435
+22 7488
+23 2187
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 163782
+18 108830
+19 76764
+20 51402
+21 26433
+22 9998
+23 2510
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.10828
+all need powder -2.21968
+delete speed < 18 need powder 4.39504
+delete speed < 19 need powder 3.97885
+delete speed < 20 need powder 3.64967
+delete speed < 21 need powder 3.32559
+delete speed < 22 need powder 3.11228
+need waste money 38715
+
+format
+3 7 11 11 17 95624
+18 48383
+19 29808
+20 23261
+21 16340
+22 7466
+23 2212
+24 316
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 223410
+18 127786
+19 79403
+20 49595
+21 26334
+22 9994
+23 2528
+24 316
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.58872
+all need powder -0.98907
+delete speed < 18 need powder 8.34705
+delete speed < 19 need powder 7.7188
+delete speed < 20 need powder 7.33174
+delete speed < 21 need powder 7.0297
+delete speed < 22 need powder 6.81753
+need waste money 57701.9
+
+format
+3 7 11 12 17 96273
+18 48362
+19 30158
+20 23520
+21 16402
+22 7420
+23 2151
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 224608
+18 128335
+19 79973
+20 49815
+21 26295
+22 9893
+23 2473
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 8.20389
+all need powder -1.36912
+delete speed < 18 need powder 6.95403
+delete speed < 19 need powder 6.32617
+delete speed < 20 need powder 5.93464
+delete speed < 21 need powder 5.62929
+delete speed < 22 need powder 5.41635
+need waste money 50564.3
+
+format
+3 7 11 13 17 76140
+18 48721
+19 30008
+20 23669
+21 16193
+22 7260
+23 2269
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 204589
+18 128449
+19 79728
+20 49720
+21 26051
+22 9858
+23 2598
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.49517
+all need powder -1.83842
+delete speed < 18 need powder 5.50686
+delete speed < 19 need powder 4.87446
+delete speed < 20 need powder 4.48495
+delete speed < 21 need powder 4.17772
+delete speed < 22 need powder 3.96754
+need waste money 43205.1
+
+format
+3 7 11 14 17 63169
+18 37901
+19 29989
+20 23653
+21 16299
+22 7537
+23 2193
+24 391
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 181132
+18 117963
+19 80062
+20 50073
+21 26420
+22 10121
+23 2584
+24 391
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.44356
+all need powder -2.12847
+delete speed < 18 need powder 4.62338
+delete speed < 19 need powder 4.13128
+delete speed < 20 need powder 3.74191
+delete speed < 21 need powder 3.43481
+delete speed < 22 need powder 3.22318
+need waste money 39399.6
+
+format
+3 7 11 15 17 54913
+18 30245
+19 23385
+20 23463
+21 16326
+22 7464
+23 2132
+24 352
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 158280
+18 103367
+19 73122
+20 49737
+21 26274
+22 9948
+23 2484
+24 352
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.69475
+all need powder -2.3341
+delete speed < 18 need powder 3.98183
+delete speed < 19 need powder 3.58918
+delete speed < 20 need powder 3.28558
+delete speed < 21 need powder 2.98097
+delete speed < 22 need powder 2.76901
+need waste money 37088.9
+
+format
+3 7 11 16 17 54019
+18 20593
+19 14754
+20 16742
+21 16414
+22 7531
+23 2114
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 132492
+18 78473
+19 57880
+20 43126
+21 26384
+22 9970
+23 2439
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.85288
+all need powder -2.56519
+delete speed < 18 need powder 3.1517
+delete speed < 19 need powder 2.88439
+delete speed < 20 need powder 2.69288
+delete speed < 21 need powder 2.47556
+delete speed < 22 need powder 2.2625
+need waste money 34502
+
+format
+3 7 12 12 17 90618
+18 38542
+19 18755
+20 17086
+21 13662
+22 7576
+23 2187
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 188753
+18 98135
+19 59593
+20 40838
+21 23752
+22 10090
+23 2514
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.59554
+all need powder -1.81069
+delete speed < 18 need powder 5.41935
+delete speed < 19 need powder 4.91909
+delete speed < 20 need powder 4.67566
+delete speed < 21 need powder 4.45389
+delete speed < 22 need powder 4.27656
+need waste money 44987.2
+
+format
+3 7 12 13 17 71133
+18 39280
+19 19053
+20 16906
+21 13671
+22 7453
+23 2183
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 170012
+18 98879
+19 59599
+20 40546
+21 23640
+22 9969
+23 2516
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.92421
+all need powder -2.27136
+delete speed < 18 need powder 4.0006
+delete speed < 19 need powder 3.49058
+delete speed < 20 need powder 3.24319
+delete speed < 21 need powder 3.02368
+delete speed < 22 need powder 2.84617
+need waste money 37705.9
+
+format
+3 7 12 14 17 58121
+18 28527
+19 19023
+20 17258
+21 13583
+22 7565
+23 2120
+24 356
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 146553
+18 88432
+19 59905
+20 40882
+21 23624
+22 10041
+23 2476
+24 356
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.88869
+all need powder -2.55544
+delete speed < 18 need powder 3.13422
+delete speed < 19 need powder 2.76392
+delete speed < 20 need powder 2.51698
+delete speed < 21 need powder 2.29296
+delete speed < 22 need powder 2.11664
+need waste money 34000.9
+
+format
+3 7 12 15 17 54028
+18 25102
+19 16280
+20 17088
+21 13895
+22 7465
+23 2112
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 136277
+18 82249
+19 57147
+20 40867
+21 23779
+22 9884
+23 2419
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.55096
+all need powder -2.64842
+delete speed < 18 need powder 2.8496
+delete speed < 19 need powder 2.52374
+delete speed < 20 need powder 2.3124
+delete speed < 21 need powder 2.09058
+delete speed < 22 need powder 1.9102
+need waste money 32938.9
+
+format
+3 7 12 16 17 53448
+18 20605
+19 11362
+20 13536
+21 13770
+22 7387
+23 2183
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 122621
+18 69173
+19 48568
+20 37206
+21 23670
+22 9900
+23 2513
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.1095
+all need powder -2.76982
+delete speed < 18 need powder 2.41567
+delete speed < 19 need powder 2.14819
+delete speed < 20 need powder 2.0007
+delete speed < 21 need powder 1.82498
+delete speed < 22 need powder 1.64623
+need waste money 31601.1
+
+format
+3 7 12 17 17 53383
+18 19869
+19 4402
+20 6507
+21 8669
+22 7577
+23 2093
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 102840
+18 49457
+19 29588
+20 25186
+21 18679
+22 10010
+23 2433
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.4683
+all need powder -2.94641
+delete speed < 18 need powder 1.77523
+delete speed < 19 need powder 1.51727
+delete speed < 20 need powder 1.46011
+delete speed < 21 need powder 1.37563
+delete speed < 22 need powder 1.26308
+need waste money 29640.5
+
+format
+3 8 8 11 17 102637
+18 55202
+19 23139
+20 15918
+21 12149
+22 6550
+23 2168
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 218088
+18 115451
+19 60249
+20 37110
+21 21192
+22 9043
+23 2493
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 10.5003
+all need powder -0.737677
+delete speed < 18 need powder 9.16777
+delete speed < 19 need powder 8.45111
+delete speed < 20 need powder 8.1507
+delete speed < 21 need powder 7.94405
+delete speed < 22 need powder 7.78632
+need waste money 62079
+
+format
+3 8 8 12 17 102750
+18 55142
+19 23004
+20 15885
+21 12462
+22 6456
+23 2145
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 218167
+18 115417
+19 60275
+20 37271
+21 21386
+22 8924
+23 2468
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 9.18851
+all need powder -1.09886
+delete speed < 18 need powder 7.85439
+delete speed < 19 need powder 7.13842
+delete speed < 20 need powder 6.83973
+delete speed < 21 need powder 6.63347
+delete speed < 22 need powder 6.47167
+need waste money 55372.5
+
+format
+3 8 8 13 17 78434
+18 55206
+19 23259
+20 15856
+21 12350
+22 6496
+23 2221
+24 343
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 194165
+18 115731
+19 60525
+20 37266
+21 21410
+22 9060
+23 2564
+24 343
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.11107
+all need powder -1.67001
+delete speed < 18 need powder 6.09269
+delete speed < 19 need powder 5.37589
+delete speed < 20 need powder 5.0739
+delete speed < 21 need powder 4.86802
+delete speed < 22 need powder 4.70767
+need waste money 46392.8
+
+format
+3 8 9 11 17 85328
+18 48513
+19 23345
+20 15871
+21 12373
+22 6440
+23 2153
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 194342
+18 109014
+19 60501
+20 37156
+21 21285
+22 8912
+23 2472
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 7.32398
+all need powder -1.61184
+delete speed < 18 need powder 6.21597
+delete speed < 19 need powder 5.58601
+delete speed < 20 need powder 5.28286
+delete speed < 21 need powder 5.07677
+delete speed < 22 need powder 4.9161
+need waste money 48036.5
+
+format
+3 8 9 12 17 85103
+18 48617
+19 22899
+20 15693
+21 12333
+22 6532
+23 2267
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 193779
+18 108676
+19 60059
+20 37160
+21 21467
+22 9134
+23 2602
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.61441
+all need powder -1.8053
+delete speed < 18 need powder 5.50987
+delete speed < 19 need powder 4.87888
+delete speed < 20 need powder 4.58168
+delete speed < 21 need powder 4.378
+delete speed < 22 need powder 4.21794
+need waste money 44479.3
+
+format
+3 8 9 13 17 69939
+18 48346
+19 23377
+20 15608
+21 12434
+22 6419
+23 2183
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 178625
+18 108686
+19 60340
+20 36963
+21 21355
+22 8921
+23 2502
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.30958
+all need powder -2.16521
+delete speed < 18 need powder 4.40154
+delete speed < 19 need powder 3.77384
+delete speed < 20 need powder 3.47033
+delete speed < 21 need powder 3.26768
+delete speed < 22 need powder 3.10625
+need waste money 38811.5
+
+format
+3 8 9 14 17 52397
+18 34908
+19 23241
+20 15716
+21 12268
+22 6507
+23 2025
+24 308
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 147370
+18 94973
+19 60065
+20 36824
+21 21108
+22 8840
+23 2333
+24 308
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.90494
+all need powder -2.55119
+delete speed < 18 need powder 3.22472
+delete speed < 19 need powder 2.77154
+delete speed < 20 need powder 2.46982
+delete speed < 21 need powder 2.26579
+delete speed < 22 need powder 2.10653
+need waste money 33742.7
+
+format
+3 8 10 11 17 74054
+18 41728
+19 20526
+20 16012
+21 12407
+22 6474
+23 2141
+24 360
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 173702
+18 99648
+19 57920
+20 37394
+21 21382
+22 8975
+23 2501
+24 360
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.92433
+all need powder -1.99568
+delete speed < 18 need powder 4.96302
+delete speed < 19 need powder 4.42133
+delete speed < 20 need powder 4.15488
+delete speed < 21 need powder 3.94703
+delete speed < 22 need powder 3.78597
+need waste money 42501
+
+format
+3 8 10 12 17 74272
+18 41801
+19 20475
+20 15759
+21 12354
+22 6446
+23 2145
+24 318
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 173570
+18 99298
+19 57497
+20 37022
+21 21263
+22 8909
+23 2463
+24 318
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.2628
+all need powder -2.17713
+delete speed < 18 need powder 4.29882
+delete speed < 19 need powder 3.75628
+delete speed < 20 need powder 3.49054
+delete speed < 21 need powder 3.286
+delete speed < 22 need powder 3.12566
+need waste money 39126.8
+
+format
+3 8 10 13 17 62098
+18 41925
+19 20821
+20 15783
+21 12130
+22 6524
+23 2142
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 161732
+18 99634
+19 57709
+20 36888
+21 21105
+22 8975
+23 2451
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.2302
+all need powder -2.46162
+delete speed < 18 need powder 3.42408
+delete speed < 19 need powder 2.87983
+delete speed < 20 need powder 2.60954
+delete speed < 21 need powder 2.40466
+delete speed < 22 need powder 2.24719
+need waste money 34654
+
+format
+3 8 10 14 17 49132
+18 31973
+19 20803
+20 15913
+21 12263
+22 6530
+23 2129
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 139083
+18 89951
+19 57978
+20 37175
+21 21262
+22 8999
+23 2469
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.19361
+all need powder -2.74628
+delete speed < 18 need powder 2.55592
+delete speed < 19 need powder 2.14094
+delete speed < 20 need powder 1.87094
+delete speed < 21 need powder 1.6644
+delete speed < 22 need powder 1.50524
+need waste money 30879
+
+format
+3 8 10 15 17 43088
+18 25806
+19 16280
+20 15957
+21 12201
+22 6463
+23 2192
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 122318
+18 79230
+19 53424
+20 37144
+21 21187
+22 8986
+23 2523
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.65
+all need powder -2.89649
+delete speed < 18 need powder 2.09058
+delete speed < 19 need powder 1.75553
+delete speed < 20 need powder 1.54416
+delete speed < 21 need powder 1.33699
+delete speed < 22 need powder 1.17858
+need waste money 29213.8
+
+format
+3 8 11 11 17 73959
+18 41646
+19 20396
+20 15689
+21 12412
+22 6464
+23 2204
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 173098
+18 99139
+19 57493
+20 37097
+21 21408
+22 8996
+23 2532
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.86928
+all need powder -2.01023
+delete speed < 18 need powder 4.90939
+delete speed < 19 need powder 4.36888
+delete speed < 20 need powder 4.10416
+delete speed < 21 need powder 3.90054
+delete speed < 22 need powder 3.73945
+need waste money 42280.2
+
+format
+3 8 11 12 17 73806
+18 41190
+19 20284
+20 15730
+21 12314
+22 6426
+23 2046
+24 350
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 172146
+18 98340
+19 57150
+20 36866
+21 21136
+22 8822
+23 2396
+24 350
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.19382
+all need powder -2.19622
+delete speed < 18 need powder 4.23585
+delete speed < 19 need powder 3.70122
+delete speed < 20 need powder 3.43794
+delete speed < 21 need powder 3.23378
+delete speed < 22 need powder 3.07395
+need waste money 38878.8
+
+format
+3 8 11 13 17 61483
+18 41079
+19 20321
+20 15800
+21 12231
+22 6434
+23 2170
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 159858
+18 98375
+19 57296
+20 36975
+21 21175
+22 8944
+23 2510
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.14837
+all need powder -2.48413
+delete speed < 18 need powder 3.35023
+delete speed < 19 need powder 2.81696
+delete speed < 20 need powder 2.55316
+delete speed < 21 need powder 2.34806
+delete speed < 22 need powder 2.18928
+need waste money 34390.9
+
+format
+3 8 11 14 17 48614
+18 31246
+19 20145
+20 15549
+21 12331
+22 6434
+23 2243
+24 361
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 136923
+18 88309
+19 57063
+20 36918
+21 21369
+22 9038
+23 2604
+24 361
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.11465
+all need powder -2.76834
+delete speed < 18 need powder 2.48359
+delete speed < 19 need powder 2.07798
+delete speed < 20 need powder 1.81648
+delete speed < 21 need powder 1.61464
+delete speed < 22 need powder 1.45457
+need waste money 30642.3
+
+format
+3 8 11 15 17 42748
+18 25496
+19 15970
+20 15583
+21 12323
+22 6473
+23 2160
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 121088
+18 78340
+19 52844
+20 36874
+21 21291
+22 8968
+23 2495
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.58985
+all need powder -2.91262
+delete speed < 18 need powder 2.03495
+delete speed < 19 need powder 1.70399
+delete speed < 20 need powder 1.49669
+delete speed < 21 need powder 1.29441
+delete speed < 22 need powder 1.13445
+need waste money 29013.2
+
+format
+3 8 11 16 17 42694
+18 20360
+19 10966
+20 11798
+21 12157
+22 6530
+23 2198
+24 326
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 107029
+18 64335
+19 43975
+20 33009
+21 21211
+22 9054
+23 2524
+24 326
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.13487
+all need powder -3.03837
+delete speed < 18 need powder 1.58049
+delete speed < 19 need powder 1.31612
+delete speed < 20 need powder 1.17373
+delete speed < 21 need powder 1.02053
+delete speed < 22 need powder 0.862675
+need waste money 27620.1
+
+format
+3 8 12 12 17 71393
+18 37022
+19 14948
+20 12658
+21 11165
+22 6368
+23 2237
+24 358
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 156149
+18 84756
+19 47734
+20 32786
+21 20128
+22 8963
+23 2595
+24 358
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.44852
+all need powder -2.40196
+delete speed < 18 need powder 3.5216
+delete speed < 19 need powder 3.04094
+delete speed < 20 need powder 2.84686
+delete speed < 21 need powder 2.68252
+delete speed < 22 need powder 2.53756
+need waste money 36266.2
+
+format
+3 8 12 13 17 60104
+18 36967
+19 15212
+20 12652
+21 11180
+22 6435
+23 2125
+24 320
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 144995
+18 84891
+19 47924
+20 32712
+21 20060
+22 8880
+23 2445
+24 320
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.43322
+all need powder -2.68077
+delete speed < 18 need powder 2.65299
+delete speed < 19 need powder 2.17311
+delete speed < 20 need powder 1.97564
+delete speed < 21 need powder 1.8114
+delete speed < 22 need powder 1.66627
+need waste money 31825.5
+
+format
+3 8 12 14 17 45833
+18 26986
+19 15118
+20 12327
+21 10944
+22 6454
+23 2130
+24 303
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 120095
+18 74262
+19 47276
+20 32158
+21 19831
+22 8887
+23 2433
+24 303
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.36951
+all need powder -2.97365
+delete speed < 18 need powder 1.77443
+delete speed < 19 need powder 1.42406
+delete speed < 20 need powder 1.22778
+delete speed < 21 need powder 1.06773
+delete speed < 22 need powder 0.925635
+need waste money 28049.7
+
+format
+3 8 12 15 17 42762
+18 23252
+19 12377
+20 12386
+21 11113
+22 6429
+23 2171
+24 313
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 110803
+18 68041
+19 44789
+20 32412
+21 20026
+22 8913
+23 2484
+24 313
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.05787
+all need powder -3.05965
+delete speed < 18 need powder 1.50259
+delete speed < 19 need powder 1.20064
+delete speed < 20 need powder 1.03992
+delete speed < 21 need powder 0.879083
+delete speed < 22 need powder 0.734774
+need waste money 27071.5
+
+format
+3 8 12 16 17 42415
+18 20387
+19 9202
+20 10203
+21 11136
+22 6477
+23 2174
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 102309
+18 59894
+19 39507
+20 30305
+21 20102
+22 8966
+23 2489
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.77803
+all need powder -3.13559
+delete speed < 18 need powder 1.22754
+delete speed < 19 need powder 0.962942
+delete speed < 20 need powder 0.843512
+delete speed < 21 need powder 0.711091
+delete speed < 22 need powder 0.566561
+need waste money 26220
+
+format
+3 8 12 17 17 42217
+18 19684
+19 4296
+20 5113
+21 7335
+22 6569
+23 2126
+24 317
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 87657
+18 45440
+19 25756
+20 21460
+21 16347
+22 9012
+23 2443
+24 317
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.3032
+all need powder -3.26637
+delete speed < 18 need powder 0.755224
+delete speed < 19 need powder 0.499726
+delete speed < 20 need powder 0.443964
+delete speed < 21 need powder 0.377598
+delete speed < 22 need powder 0.28239
+need waste money 24771
+
+format
+3 8 13 13 17 40448
+18 33512
+19 9152
+20 5749
+21 7060
+22 4734
+23 2156
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 103144
+18 62696
+19 29184
+20 20032
+21 14283
+22 7223
+23 2489
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.17451
+all need powder -3.02698
+delete speed < 18 need powder 1.64943
+delete speed < 19 need powder 1.21439
+delete speed < 20 need powder 1.09558
+delete speed < 21 need powder 1.02095
+delete speed < 22 need powder 0.929298
+need waste money 28313
+
+format
+3 8 13 14 17 27880
+18 23364
+19 9108
+20 5703
+21 7113
+22 4804
+23 2162
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 80462
+18 52582
+19 29218
+20 20110
+21 14407
+22 7294
+23 2490
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.15677
+all need powder -3.30749
+delete speed < 18 need powder 0.794708
+delete speed < 19 need powder 0.491293
+delete speed < 20 need powder 0.373013
+delete speed < 21 need powder 0.298951
+delete speed < 22 need powder 0.206579
+need waste money 24634.1
+
+format
+3 8 13 15 17 24606
+18 20389
+19 6702
+20 5781
+21 6815
+22 4959
+23 2087
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 71668
+18 47062
+19 26673
+20 19971
+21 14190
+22 7375
+23 2416
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.859008
+all need powder -3.38874
+delete speed < 18 need powder 0.539585
+delete speed < 19 need powder 0.274904
+delete speed < 20 need powder 0.187902
+delete speed < 21 need powder 0.112856
+delete speed < 22 need powder 0.0243871
+need waste money 23710.1
+
+format
+3 8 13 16 17 24638
+18 19858
+19 6351
+20 5260
+21 6973
+22 4806
+23 2254
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 70467
+18 45829
+19 25971
+20 19620
+21 14360
+22 7387
+23 2581
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.825249
+all need powder -3.39818
+delete speed < 18 need powder 0.505378
+delete speed < 19 need powder 0.247565
+delete speed < 20 need powder 0.165111
+delete speed < 21 need powder 0.0968218
+delete speed < 22 need powder 0.00629252
+need waste money 23611.8
+
+format
+3 8 13 17 17 24803
+18 19656
+19 4036
+20 3019
+21 5174
+22 4837
+23 2135
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 63988
+18 39185
+19 19529
+20 15493
+21 12474
+22 7300
+23 2463
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.616441
+all need powder -3.45551
+delete speed < 18 need powder 0.294447
+delete speed < 19 need powder 0.039272
+delete speed < 20 need powder -0.0131235
+delete speed < 21 need powder -0.0523163
+delete speed < 22 need powder -0.119485
+need waste money 22969.1
+
+format
+3 8 13 18 17 0
+18 19732
+19 3730
+20 235
+21 2300
+22 2738
+23 2211
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 31285
+18 31285
+19 11553
+20 7823
+21 7588
+22 5288
+23 2550
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.0288395
+all need powder -3.61668
+delete speed < 18 need powder 0.0288395
+delete speed < 19 need powder -0.227245
+delete speed < 20 need powder -0.275654
+delete speed < 21 need powder -0.278704
+delete speed < 22 need powder -0.308553
+need waste money 22146.9
+
+format
+4 5 8 11 17 82939
+18 46174
+19 23528
+20 14348
+21 10319
+22 5244
+23 1697
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 184560
+18 101621
+19 55447
+20 31919
+21 17571
+22 7252
+23 2008
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.55121
+all need powder -1.82369
+delete speed < 18 need powder 5.47441
+delete speed < 19 need powder 4.87494
+delete speed < 20 need powder 4.56947
+delete speed < 21 need powder 4.3832
+delete speed < 22 need powder 4.24922
+need waste money 45187.3
+
+format
+4 5 8 12 17 83232
+18 46079
+19 23630
+20 14214
+21 10139
+22 5269
+23 1759
+24 332
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 184654
+18 101422
+19 55343
+20 31713
+21 17499
+22 7360
+23 2091
+24 332
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.5238
+all need powder -2.10665
+delete speed < 18 need powder 4.44304
+delete speed < 19 need powder 3.84471
+delete speed < 20 need powder 3.53787
+delete speed < 21 need powder 3.3533
+delete speed < 22 need powder 3.22165
+need waste money 39946.9
+
+format
+4 5 8 13 17 64289
+18 45641
+19 23307
+20 14256
+21 10242
+22 5182
+23 1762
+24 358
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 165037
+18 100748
+19 55107
+20 31800
+21 17544
+22 7302
+23 2120
+24 358
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.87697
+all need powder -2.55937
+delete speed < 18 need powder 3.0422
+delete speed < 19 need powder 2.44957
+delete speed < 20 need powder 2.14693
+delete speed < 21 need powder 1.96182
+delete speed < 22 need powder 1.82884
+need waste money 32863.2
+
+format
+4 5 9 11 17 74633
+18 42675
+19 23682
+20 14164
+21 10081
+22 5279
+23 1736
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 172580
+18 97947
+19 55272
+20 31590
+21 17426
+22 7345
+23 2066
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.9627
+all need powder -2.26035
+delete speed < 18 need powder 3.9938
+delete speed < 19 need powder 3.43978
+delete speed < 20 need powder 3.13234
+delete speed < 21 need powder 2.94846
+delete speed < 22 need powder 2.81758
+need waste money 38175.4
+
+format
+4 5 9 12 17 75122
+18 42877
+19 23547
+20 14158
+21 10140
+22 5327
+23 1712
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 173190
+18 98068
+19 55191
+20 31644
+21 17486
+22 7346
+23 2019
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.24988
+all need powder -2.45604
+delete speed < 18 need powder 3.27476
+delete speed < 19 need powder 2.71819
+delete speed < 20 need powder 2.41253
+delete speed < 21 need powder 2.22875
+delete speed < 22 need powder 2.09713
+need waste money 34513.2
+
+format
+4 5 9 13 17 59958
+18 42927
+19 23805
+20 14114
+21 10031
+22 5094
+23 1779
+24 334
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 158042
+18 98084
+19 55157
+20 31352
+21 17238
+22 7207
+23 2113
+24 334
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.99661
+all need powder -2.80116
+delete speed < 18 need powder 2.21816
+delete speed < 19 need powder 1.66083
+delete speed < 20 need powder 1.35177
+delete speed < 21 need powder 1.16853
+delete speed < 22 need powder 1.03829
+need waste money 29120
+
+format
+4 5 9 14 17 45439
+18 31870
+19 23558
+20 14187
+21 10001
+22 5202
+23 1879
+24 356
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 132492
+18 87053
+19 55183
+20 31625
+21 17438
+22 7437
+23 2235
+24 356
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.84223
+all need powder -3.11892
+delete speed < 18 need powder 1.25218
+delete speed < 19 need powder 0.83833
+delete speed < 20 need powder 0.532417
+delete speed < 21 need powder 0.348192
+delete speed < 22 need powder 0.218324
+need waste money 24927.1
+
+format
+4 5 10 11 17 62866
+18 35716
+19 20787
+20 14167
+21 10037
+22 5191
+23 1701
+24 376
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 150841
+18 87975
+19 52259
+20 31472
+21 17305
+22 7268
+23 2077
+24 376
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.49825
+all need powder -2.66246
+delete speed < 18 need powder 2.68232
+delete speed < 19 need powder 2.21876
+delete speed < 20 need powder 1.94897
+delete speed < 21 need powder 1.7651
+delete speed < 22 need powder 1.63483
+need waste money 32396.2
+
+format
+4 5 10 12 17 63168
+18 35606
+19 21003
+20 14162
+21 10228
+22 5255
+23 1737
+24 316
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 151475
+18 88307
+19 52701
+20 31698
+21 17536
+22 7308
+23 2053
+24 316
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.82053
+all need powder -2.849
+delete speed < 18 need powder 2.00063
+delete speed < 19 need powder 1.53848
+delete speed < 20 need powder 1.26587
+delete speed < 21 need powder 1.08205
+delete speed < 22 need powder 0.949291
+need waste money 28901.3
+
+format
+4 5 10 13 17 52099
+18 35967
+19 21173
+20 14291
+21 10097
+22 5136
+23 1733
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 140827
+18 88728
+19 52761
+20 31588
+21 17297
+22 7200
+23 2064
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.88259
+all need powder -3.10719
+delete speed < 18 need powder 1.20629
+delete speed < 19 need powder 0.739392
+delete speed < 20 need powder 0.464542
+delete speed < 21 need powder 0.279028
+delete speed < 22 need powder 0.147957
+need waste money 24820.9
+
+format
+4 5 10 14 17 42077
+18 27799
+19 20988
+20 14267
+21 10082
+22 5226
+23 1784
+24 348
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 122571
+18 80494
+19 52695
+20 31707
+21 17440
+22 7358
+23 2132
+24 348
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.07391
+all need powder -3.32928
+delete speed < 18 need powder 0.527799
+delete speed < 19 need powder 0.167002
+delete speed < 20 need powder -0.105396
+delete speed < 21 need powder -0.290563
+delete speed < 22 need powder -0.421415
+need waste money 21913.9
+
+format
+4 5 10 15 17 34927
+18 21108
+19 15661
+20 14332
+21 10064
+22 5128
+23 1755
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 103315
+18 68388
+19 47280
+20 31619
+21 17287
+22 7223
+23 2095
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.432727
+all need powder -3.50572
+delete speed < 18 need powder -0.0206031
+delete speed < 19 need powder -0.294572
+delete speed < 20 need powder -0.497841
+delete speed < 21 need powder -0.683862
+delete speed < 22 need powder -0.814486
+need waste money 19927.5
+
+format
+4 6 8 11 17 83192
+18 46364
+19 23509
+20 14350
+21 10044
+22 5171
+23 1820
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 184764
+18 101572
+19 55208
+20 31699
+21 17349
+22 7305
+23 2134
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.55748
+all need powder -1.8213
+delete speed < 18 need powder 5.47763
+delete speed < 19 need powder 4.87581
+delete speed < 20 need powder 4.57066
+delete speed < 21 need powder 4.3844
+delete speed < 22 need powder 4.25402
+need waste money 45216.5
+
+format
+4 6 8 12 17 83212
+18 45966
+19 23579
+20 14380
+21 10116
+22 5207
+23 1624
+24 344
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 184428
+18 101216
+19 55250
+20 31671
+21 17291
+22 7175
+23 1968
+24 344
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.51795
+all need powder -2.10754
+delete speed < 18 need powder 4.43772
+delete speed < 19 need powder 3.841
+delete speed < 20 need powder 3.5349
+delete speed < 21 need powder 3.34823
+delete speed < 22 need powder 3.2169
+need waste money 39918.9
+
+format
+4 6 8 13 17 64713
+18 45917
+19 23696
+20 14251
+21 10200
+22 5155
+23 1759
+24 359
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 166050
+18 101337
+19 55420
+20 31724
+21 17473
+22 7273
+23 2118
+24 359
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.90269
+all need powder -2.55187
+delete speed < 18 need powder 3.06256
+delete speed < 19 need powder 2.46645
+delete speed < 20 need powder 2.15882
+delete speed < 21 need powder 1.9738
+delete speed < 22 need powder 1.84138
+need waste money 32922.4
+
+format
+4 6 9 11 17 74856
+18 42550
+19 23830
+20 14311
+21 10011
+22 5153
+23 1713
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 172735
+18 97879
+19 55329
+20 31499
+21 17188
+22 7177
+23 2024
+24 311
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.96018
+all need powder -2.26027
+delete speed < 18 need powder 3.98866
+delete speed < 19 need powder 3.43642
+delete speed < 20 need powder 3.12714
+delete speed < 21 need powder 2.9414
+delete speed < 22 need powder 2.81147
+need waste money 38153.4
+
+format
+4 6 9 12 17 74787
+18 42784
+19 23593
+20 14270
+21 10164
+22 5081
+23 1700
+24 344
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 172723
+18 97936
+19 55152
+20 31559
+21 17289
+22 7125
+23 2044
+24 344
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.24273
+all need powder -2.45835
+delete speed < 18 need powder 3.27181
+delete speed < 19 need powder 2.71638
+delete speed < 20 need powder 2.41008
+delete speed < 21 need powder 2.22483
+delete speed < 22 need powder 2.09287
+need waste money 34516.7
+
+format
+4 6 9 13 17 60461
+18 42684
+19 23708
+20 14266
+21 10168
+22 5143
+23 1816
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 158575
+18 98114
+19 55430
+20 31722
+21 17456
+22 7288
+23 2145
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.99288
+all need powder -2.80193
+delete speed < 18 need powder 2.208
+delete speed < 19 need powder 1.65389
+delete speed < 20 need powder 1.34612
+delete speed < 21 need powder 1.16092
+delete speed < 22 need powder 1.02893
+need waste money 29081.5
+
+format
+4 6 9 14 17 45597
+18 31459
+19 23426
+20 14210
+21 10045
+22 5232
+23 1719
+24 313
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 132001
+18 86404
+19 54945
+20 31519
+21 17309
+22 7264
+23 2032
+24 313
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.83085
+all need powder -3.12106
+delete speed < 18 need powder 1.23906
+delete speed < 19 need powder 0.830764
+delete speed < 20 need powder 0.526726
+delete speed < 21 need powder 0.3423
+delete speed < 22 need powder 0.21193
+need waste money 24906.6
+
+format
+4 6 10 11 17 62424
+18 35702
+19 20728
+20 14105
+21 10083
+22 5192
+23 1769
+24 321
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 150324
+18 87900
+19 52198
+20 31470
+21 17365
+22 7282
+23 2090
+24 321
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.49146
+all need powder -2.665
+delete speed < 18 need powder 2.68103
+delete speed < 19 need powder 2.21752
+delete speed < 20 need powder 1.94842
+delete speed < 21 need powder 1.7653
+delete speed < 22 need powder 1.63439
+need waste money 32386.1
+
+format
+4 6 10 12 17 63076
+18 35723
+19 20982
+20 14188
+21 10104
+22 5157
+23 1777
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 151352
+18 88276
+19 52553
+20 31571
+21 17383
+22 7279
+23 2122
+24 345
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.8209
+all need powder -2.84921
+delete speed < 18 need powder 2.00207
+delete speed < 19 need powder 1.53833
+delete speed < 20 need powder 1.26595
+delete speed < 21 need powder 1.08177
+delete speed < 22 need powder 0.950605
+need waste money 28900.3
+
+format
+4 6 10 13 17 52338
+18 35899
+19 20952
+20 14268
+21 10155
+22 5162
+23 1684
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 140813
+18 88475
+19 52576
+20 31624
+21 17356
+22 7201
+23 2039
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.87076
+all need powder -3.11051
+delete speed < 18 need powder 1.19133
+delete speed < 19 need powder 0.725303
+delete speed < 20 need powder 0.453312
+delete speed < 21 need powder 0.268091
+delete speed < 22 need powder 0.136263
+need waste money 24769.8
+
+format
+4 6 10 14 17 41895
+18 28163
+19 21010
+20 14316
+21 10049
+22 5186
+23 1726
+24 294
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 122639
+18 80744
+19 52581
+20 31571
+21 17255
+22 7206
+23 2020
+24 294
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.06885
+all need powder -3.33088
+delete speed < 18 need powder 0.525038
+delete speed < 19 need powder 0.159472
+delete speed < 20 need powder -0.113245
+delete speed < 21 need powder -0.299071
+delete speed < 22 need powder -0.429511
+need waste money 21880.7
+
+format
+4 6 10 15 17 34948
+18 21190
+19 15732
+20 14244
+21 10107
+22 5236
+23 1757
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 103538
+18 68590
+19 47400
+20 31668
+21 17424
+22 7317
+23 2081
+24 324
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.439745
+all need powder -3.50393
+delete speed < 18 need powder -0.0139023
+delete speed < 19 need powder -0.288962
+delete speed < 20 need powder -0.493173
+delete speed < 21 need powder -0.67807
+delete speed < 22 need powder -0.809265
+need waste money 19943.3
+
+format
+4 6 11 11 17 60498
+18 32926
+19 19218
+20 13646
+21 10125
+22 5302
+23 1766
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 143795
+18 83297
+19 50371
+20 31153
+21 17507
+22 7382
+23 2080
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.10452
+all need powder -2.77109
+delete speed < 18 need powder 2.3192
+delete speed < 19 need powder 1.89179
+delete speed < 20 need powder 1.64233
+delete speed < 21 need powder 1.46519
+delete speed < 22 need powder 1.33376
+need waste money 30911
+
+format
+4 6 11 12 17 60467
+18 32914
+19 19091
+20 13637
+21 10102
+22 5176
+23 1762
+24 305
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 143454
+18 82987
+19 50073
+20 30982
+21 17345
+22 7243
+23 2067
+24 305
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.41233
+all need powder -2.96139
+delete speed < 18 need powder 1.62745
+delete speed < 19 need powder 1.20021
+delete speed < 20 need powder 0.9524
+delete speed < 21 need powder 0.775387
+delete speed < 22 need powder 0.644259
+need waste money 27404.1
+
+format
+4 6 11 13 17 49712
+18 32960
+19 18951
+20 13470
+21 9888
+22 5258
+23 1745
+24 312
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 132296
+18 82584
+19 49624
+20 30673
+21 17203
+22 7315
+23 2057
+24 312
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.4609
+all need powder -3.22388
+delete speed < 18 need powder 0.815321
+delete speed < 19 need powder 0.38729
+delete speed < 20 need powder 0.141186
+delete speed < 21 need powder -0.0337409
+delete speed < 22 need powder -0.16215
+need waste money 23308.7
+
+format
+4 6 11 14 17 40272
+18 26054
+19 18953
+20 13689
+21 10269
+22 5208
+23 1698
+24 343
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 116486
+18 76214
+19 50160
+20 31207
+21 17518
+22 7249
+23 2041
+24 343
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.757846
+all need powder -3.4169
+delete speed < 18 need powder 0.234941
+delete speed < 19 need powder -0.103354
+delete speed < 20 need powder -0.349446
+delete speed < 21 need powder -0.527189
+delete speed < 22 need powder -0.660525
+need waste money 20756.5
+
+format
+4 6 11 15 17 34953
+18 20335
+19 14704
+20 13463
+21 10250
+22 5100
+23 1781
+24 289
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 100875
+18 65922
+19 45587
+20 30883
+21 17420
+22 7170
+23 2070
+24 289
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.231286
+all need powder -3.56125
+delete speed < 18 need powder -0.22242
+delete speed < 19 need powder -0.486378
+delete speed < 20 need powder -0.677243
+delete speed < 21 need powder -0.851999
+delete speed < 22 need powder -0.985048
+need waste money 19122.4
+
+format
+4 6 11 16 17 34213
+18 15634
+19 9708
+20 9846
+21 10190
+22 5064
+23 1777
+24 378
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 86810
+18 52597
+19 36963
+20 27255
+21 17409
+22 7219
+23 2155
+24 378
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.218295
+all need powder -3.68481
+delete speed < 18 need powder -0.662367
+delete speed < 19 need powder -0.865291
+delete speed < 20 need powder -0.991297
+delete speed < 21 need powder -1.1191
+delete speed < 22 need powder -1.25136
+need waste money 17751
+
+format
+4 7 8 11 17 82810
+18 45601
+19 23138
+20 13951
+21 9938
+22 5100
+23 1736
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 182604
+18 99794
+19 54193
+20 31055
+21 17104
+22 7166
+23 2066
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 6.40182
+all need powder -1.86462
+delete speed < 18 need powder 5.32676
+delete speed < 19 need powder 4.73475
+delete speed < 20 need powder 4.43437
+delete speed < 21 need powder 4.25325
+delete speed < 22 need powder 4.12423
+need waste money 44565.2
+
+format
+4 7 8 12 17 83110
+18 45416
+19 22882
+20 14295
+21 10099
+22 5223
+23 1773
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 183128
+18 100018
+19 54602
+20 31720
+21 17425
+22 7326
+23 2103
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 5.38752
+all need powder -2.14338
+delete speed < 18 need powder 4.30862
+delete speed < 19 need powder 3.71904
+delete speed < 20 need powder 3.422
+delete speed < 21 need powder 3.23643
+delete speed < 22 need powder 3.10533
+need waste money 39376.7
+
+format
+4 7 8 13 17 63837
+18 45562
+19 23415
+20 14257
+21 9898
+22 5302
+23 1735
+24 346
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 164352
+18 100515
+19 54953
+20 31538
+21 17281
+22 7383
+23 2081
+24 346
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.77603
+all need powder -2.58652
+delete speed < 18 need powder 2.94733
+delete speed < 19 need powder 2.35587
+delete speed < 20 need powder 2.05191
+delete speed < 21 need powder 1.86684
+delete speed < 22 need powder 1.73835
+need waste money 32401.2
+
+format
+4 7 9 11 17 73994
+18 42461
+19 23239
+20 13953
+21 10206
+22 5341
+23 1660
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 171168
+18 97174
+19 54713
+20 31474
+21 17521
+22 7315
+23 1974
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.80843
+all need powder -2.30268
+delete speed < 18 need powder 3.84786
+delete speed < 19 need powder 3.29664
+delete speed < 20 need powder 2.99495
+delete speed < 21 need powder 2.81382
+delete speed < 22 need powder 2.68132
+need waste money 37497.1
+
+format
+4 7 9 12 17 73961
+18 41713
+19 23268
+20 13871
+21 10076
+22 5231
+23 1752
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 170202
+18 96241
+19 54528
+20 31260
+21 17389
+22 7313
+23 2082
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.10553
+all need powder -2.4964
+delete speed < 18 need powder 3.14522
+delete speed < 19 need powder 2.60362
+delete speed < 20 need powder 2.30151
+delete speed < 21 need powder 2.1214
+delete speed < 22 need powder 1.99058
+need waste money 33967.7
+
+format
+4 7 9 13 17 59952
+18 42293
+19 22935
+20 14176
+21 10089
+22 5210
+23 1661
+24 334
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 156650
+18 96698
+19 54405
+20 31470
+21 17294
+22 7205
+23 1995
+24 334
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.86321
+all need powder -2.83742
+delete speed < 18 need powder 2.085
+delete speed < 19 need powder 1.53601
+delete speed < 20 need powder 1.2383
+delete speed < 21 need powder 1.05429
+delete speed < 22 need powder 0.923325
+need waste money 28554.4
+
+format
+4 7 9 14 17 45038
+18 30887
+19 23049
+20 14020
+21 10093
+22 5207
+23 1806
+24 336
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 130436
+18 85398
+19 54511
+20 31462
+21 17442
+22 7349
+23 2142
+24 336
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.71844
+all need powder -3.15216
+delete speed < 18 need powder 1.13385
+delete speed < 19 need powder 0.732938
+delete speed < 20 need powder 0.433764
+delete speed < 21 need powder 0.251786
+delete speed < 22 need powder 0.12078
+need waste money 24466.1
+
+format
+4 7 10 11 17 62936
+18 35281
+19 20789
+20 13813
+21 10020
+22 5245
+23 1751
+24 342
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 150177
+18 87241
+19 51960
+20 31171
+21 17358
+22 7338
+23 2093
+24 342
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.38763
+all need powder -2.69306
+delete speed < 18 need powder 2.57072
+delete speed < 19 need powder 2.11278
+delete speed < 20 need powder 1.84294
+delete speed < 21 need powder 1.66365
+delete speed < 22 need powder 1.53359
+need waste money 31887.3
+
+format
+4 7 10 12 17 62939
+18 35199
+19 20525
+20 13939
+21 9953
+22 5167
+23 1693
+24 353
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 149768
+18 86829
+19 51630
+20 31105
+21 17166
+22 7213
+23 2046
+24 353
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.7101
+all need powder -2.87963
+delete speed < 18 need powder 1.89307
+delete speed < 19 need powder 1.43615
+delete speed < 20 need powder 1.16971
+delete speed < 21 need powder 0.988762
+delete speed < 22 need powder 0.85956
+need waste money 28463.9
+
+format
+4 7 10 13 17 51717
+18 35554
+19 20447
+20 14241
+21 10134
+22 5071
+23 1742
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 139220
+18 87503
+19 51949
+20 31502
+21 17261
+22 7127
+23 2056
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.77197
+all need powder -3.13755
+delete speed < 18 need powder 1.10065
+delete speed < 19 need powder 0.63913
+delete speed < 20 need powder 0.373713
+delete speed < 21 need powder 0.188854
+delete speed < 22 need powder 0.0573076
+need waste money 24370.1
+
+format
+4 7 10 14 17 41714
+18 27910
+19 20389
+20 14251
+21 10257
+22 5195
+23 1781
+24 350
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 121847
+18 80133
+19 52223
+20 31834
+21 17583
+22 7326
+23 2131
+24 350
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.988725
+all need powder -3.35312
+delete speed < 18 need powder 0.447195
+delete speed < 19 need powder 0.0848676
+delete speed < 20 need powder -0.179822
+delete speed < 21 need powder -0.364828
+delete speed < 22 need powder -0.497985
+need waste money 21525.7
+
+format
+4 7 10 15 17 34783
+18 21037
+19 15239
+20 14006
+21 9942
+22 5174
+23 1773
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 102285
+18 67502
+19 46465
+20 31226
+21 17220
+22 7278
+23 2104
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.349671
+all need powder -3.52933
+delete speed < 18 need powder -0.102027
+delete speed < 19 need powder -0.375216
+delete speed < 20 need powder -0.573112
+delete speed < 21 need powder -0.754996
+delete speed < 22 need powder -0.884104
+need waste money 19573.2
+
+format
+4 7 11 11 17 60226
+18 32793
+19 18556
+20 13428
+21 9979
+22 5161
+23 1816
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 142306
+18 82080
+19 49287
+20 30731
+21 17303
+22 7324
+23 2163
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.99902
+all need powder -2.8007
+delete speed < 18 need powder 2.21702
+delete speed < 19 need powder 1.79122
+delete speed < 20 need powder 1.55029
+delete speed < 21 need powder 1.37593
+delete speed < 22 need powder 1.24636
+need waste money 30459.1
+
+format
+4 7 11 12 17 60544
+18 32790
+19 18535
+20 13597
+21 9951
+22 5071
+23 1674
+24 313
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 142475
+18 81931
+19 49141
+20 30606
+21 17009
+22 7058
+23 1987
+24 313
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.3396
+all need powder -2.98137
+delete speed < 18 need powder 1.55372
+delete speed < 19 need powder 1.12809
+delete speed < 20 need powder 0.887504
+delete speed < 21 need powder 0.711011
+delete speed < 22 need powder 0.581844
+need waste money 27102.6
+
+format
+4 7 11 13 17 49658
+18 32348
+19 18919
+20 13743
+21 10165
+22 5231
+23 1761
+24 351
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 132176
+18 82518
+19 50170
+20 31251
+21 17508
+22 7343
+23 2112
+24 351
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.4012
+all need powder -3.23967
+delete speed < 18 need powder 0.756547
+delete speed < 19 need powder 0.33661
+delete speed < 20 need powder 0.0910069
+delete speed < 21 need powder -0.0874026
+delete speed < 22 need powder -0.219363
+need waste money 23015.1
+
+format
+4 7 11 14 17 40341
+18 26202
+19 18968
+20 13486
+21 9877
+22 5272
+23 1800
+24 287
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 116233
+18 75892
+19 49690
+20 30722
+21 17236
+22 7359
+23 2087
+24 287
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.699141
+all need powder -3.4327
+delete speed < 18 need powder 0.175455
+delete speed < 19 need powder -0.164686
+delete speed < 20 need powder -0.410919
+delete speed < 21 need powder -0.585988
+delete speed < 22 need powder -0.714206
+need waste money 20490.6
+
+format
+4 7 11 15 17 35100
+18 20142
+19 14585
+20 13440
+21 10034
+22 5172
+23 1741
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 100544
+18 65444
+19 45302
+20 30717
+21 17277
+22 7243
+23 2071
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.176702
+all need powder -3.57665
+delete speed < 18 need powder -0.279038
+delete speed < 19 need powder -0.540563
+delete speed < 20 need powder -0.729935
+delete speed < 21 need powder -0.90444
+delete speed < 22 need powder -1.03472
+need waste money 18863.3
+
+format
+4 7 11 16 17 34408
+18 15419
+19 9796
+20 9743
+21 9993
+22 5184
+23 1820
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 86677
+18 52269
+19 36850
+20 27054
+21 17311
+22 7318
+23 2134
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.261843
+all need powder -3.69718
+delete speed < 18 need powder -0.70858
+delete speed < 19 need powder -0.908773
+delete speed < 20 need powder -1.03596
+delete speed < 21 need powder -1.16246
+delete speed < 22 need powder -1.2922
+need waste money 17535.5
+
+format
+4 7 12 12 17 57689
+18 28110
+19 13575
+20 10174
+21 8940
+22 5114
+23 1706
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 125647
+18 67958
+19 39848
+20 26273
+21 16099
+22 7159
+23 2045
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.57555
+all need powder -3.19195
+delete speed < 18 need powder 0.826546
+delete speed < 19 need powder 0.461581
+delete speed < 20 need powder 0.28533
+delete speed < 21 need powder 0.153237
+delete speed < 22 need powder 0.0371644
+need waste money 24429.2
+
+format
+4 7 12 13 17 46839
+18 28095
+19 13696
+20 10225
+21 9165
+22 5205
+23 1736
+24 334
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 115295
+18 68456
+19 40361
+20 26665
+21 16440
+22 7275
+23 2070
+24 334
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.647154
+all need powder -3.44709
+delete speed < 18 need powder 0.0390779
+delete speed < 19 need powder -0.325659
+delete speed < 20 need powder -0.503464
+delete speed < 21 need powder -0.636207
+delete speed < 22 need powder -0.75519
+need waste money 20384.1
+
+format
+4 7 12 14 17 38031
+18 21620
+19 13638
+20 10073
+21 8864
+22 5250
+23 1739
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 99540
+18 61509
+19 39889
+20 26251
+21 16178
+22 7314
+23 2064
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.0416529
+all need powder -3.63679
+delete speed < 18 need powder -0.535485
+delete speed < 19 need powder -0.81622
+delete speed < 20 need powder -0.993309
+delete speed < 21 need powder -1.12411
+delete speed < 22 need powder -1.23921
+need waste money 17907.7
+
+format
+4 7 12 15 17 34672
+18 18017
+19 11182
+20 10301
+21 8681
+22 5102
+23 1629
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 89903
+18 55231
+19 37214
+20 26032
+21 15731
+22 7050
+23 1948
+24 319
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.365458
+all need powder -3.72567
+delete speed < 18 need powder -0.815622
+delete speed < 19 need powder -1.04955
+delete speed < 20 need powder -1.19473
+delete speed < 21 need powder -1.32847
+delete speed < 22 need powder -1.44118
+need waste money 16906
+
+format
+4 7 12 16 17 33796
+18 15357
+19 8297
+20 8091
+21 8889
+22 5016
+23 1745
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 81519
+18 47723
+19 32366
+20 24069
+21 15978
+22 7089
+23 2073
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.630163
+all need powder -3.7986
+delete speed < 18 need powder -1.06901
+delete speed < 19 need powder -1.26842
+delete speed < 20 need powder -1.37616
+delete speed < 21 need powder -1.48122
+delete speed < 22 need powder -1.59664
+need waste money 16112.1
+
+format
+4 7 12 17 17 34341
+18 14905
+19 4217
+20 4204
+21 5706
+22 5081
+23 1665
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 70428
+18 36087
+19 21182
+20 16965
+21 12761
+22 7055
+23 1974
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.995685
+all need powder -3.89879
+delete speed < 18 need powder -1.44149
+delete speed < 19 need powder -1.63498
+delete speed < 20 need powder -1.68972
+delete speed < 21 need powder -1.74429
+delete speed < 22 need powder -1.81837
+need waste money 14985.1
+
+format
+4 8 8 11 17 70558
+18 39708
+19 17529
+20 9933
+21 8406
+22 4667
+23 1721
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 152857
+18 82299
+19 42591
+20 25062
+21 15129
+22 6723
+23 2056
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 4.41003
+all need powder -2.41247
+delete speed < 18 need powder 3.49397
+delete speed < 19 need powder 2.97845
+delete speed < 20 need powder 2.75087
+delete speed < 21 need powder 2.62191
+delete speed < 22 need powder 2.51277
+need waste money 36519.1
+
+format
+4 8 8 12 17 70915
+18 39541
+19 17193
+20 10034
+21 8279
+22 4689
+23 1695
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 152685
+18 81770
+19 42229
+20 25036
+21 15002
+22 6723
+23 2034
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 3.71018
+all need powder -2.60522
+delete speed < 18 need powder 2.78937
+delete speed < 19 need powder 2.27595
+delete speed < 20 need powder 2.0527
+delete speed < 21 need powder 1.92241
+delete speed < 22 need powder 1.81491
+need waste money 32964.7
+
+format
+4 8 8 13 17 55431
+18 39765
+19 17616
+20 10168
+21 8401
+22 4800
+23 1714
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 138204
+18 82773
+19 43008
+20 25392
+21 15224
+22 6823
+23 2023
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.39446
+all need powder -2.96618
+delete speed < 18 need powder 1.67499
+delete speed < 19 need powder 1.15885
+delete speed < 20 need powder 0.930204
+delete speed < 21 need powder 0.798227
+delete speed < 22 need powder 0.689185
+need waste money 27214.9
+
+format
+4 8 9 11 17 61586
+18 36122
+19 17577
+20 10181
+21 8206
+22 4835
+23 1649
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 140491
+18 78905
+19 42783
+20 25206
+21 15025
+22 6819
+23 1984
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.79605
+all need powder -2.85658
+delete speed < 18 need powder 1.99637
+delete speed < 19 need powder 1.52733
+delete speed < 20 need powder 1.2991
+delete speed < 21 need powder 1.1669
+delete speed < 22 need powder 1.06035
+need waste money 29403.1
+
+format
+4 8 9 12 17 62185
+18 36597
+19 17410
+20 10065
+21 8499
+22 4718
+23 1782
+24 343
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 141599
+18 79414
+19 42817
+20 25407
+21 15342
+22 6843
+23 2125
+24 343
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 2.44968
+all need powder -2.95135
+delete speed < 18 need powder 1.6424
+delete speed < 19 need powder 1.16731
+delete speed < 20 need powder 0.941291
+delete speed < 21 need powder 0.810628
+delete speed < 22 need powder 0.700295
+need waste money 27563.5
+
+format
+4 8 9 13 17 50993
+18 36229
+19 17331
+20 10236
+21 8329
+22 4627
+23 1759
+24 301
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 129805
+18 78812
+19 42583
+20 25252
+21 15016
+22 6687
+23 2060
+24 301
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.48064
+all need powder -3.21816
+delete speed < 18 need powder 0.818536
+delete speed < 19 need powder 0.348128
+delete speed < 20 need powder 0.123097
+delete speed < 21 need powder -0.00981035
+delete speed < 22 need powder -0.117957
+need waste money 23417.1
+
+format
+4 8 9 14 17 37454
+18 26289
+19 17427
+20 10130
+21 8129
+22 4785
+23 1760
+24 341
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 106315
+18 68861
+19 42572
+20 25145
+21 15015
+22 6886
+23 2101
+24 341
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.445217
+all need powder -3.50255
+delete speed < 18 need powder -0.0409998
+delete speed < 19 need powder -0.382276
+delete speed < 20 need powder -0.608508
+delete speed < 21 need powder -0.740012
+delete speed < 22 need powder -0.845541
+need waste money 19688.7
+
+format
+4 8 10 11 17 50737
+18 30236
+19 14866
+20 10040
+21 8371
+22 4872
+23 1798
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 121250
+18 70513
+19 40277
+20 25411
+21 15371
+22 7000
+23 2128
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.43322
+all need powder -3.23068
+delete speed < 18 need powder 0.774628
+delete speed < 19 need powder 0.382152
+delete speed < 20 need powder 0.189185
+delete speed < 21 need powder 0.0588621
+delete speed < 22 need powder -0.049797
+need waste money 23953.1
+
+format
+4 8 10 12 17 50841
+18 29889
+19 14875
+20 10063
+21 8343
+22 4819
+23 1816
+24 341
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 120987
+18 70146
+19 40257
+20 25382
+21 15319
+22 6976
+23 2157
+24 341
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.08189
+all need powder -3.32746
+delete speed < 18 need powder 0.421885
+delete speed < 19 need powder 0.0338749
+delete speed < 20 need powder -0.159228
+delete speed < 21 need powder -0.289862
+delete speed < 22 need powder -0.398169
+need waste money 22188.8
+
+format
+4 8 10 13 17 43511
+18 30025
+19 15015
+20 9818
+21 8312
+22 4780
+23 1873
+24 318
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 113652
+18 70141
+19 40116
+20 25101
+21 15283
+22 6971
+23 2191
+24 318
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.423564
+all need powder -3.5086
+delete speed < 18 need powder -0.141318
+delete speed < 19 need powder -0.531118
+delete speed < 20 need powder -0.726051
+delete speed < 21 need powder -0.853513
+delete speed < 22 need powder -0.961424
+need waste money 19318.4
+
+format
+4 8 10 14 17 34459
+18 22911
+19 15016
+20 10141
+21 8377
+22 4728
+23 1749
+24 300
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 97681
+18 63222
+19 40311
+20 25295
+21 15154
+22 6777
+23 2049
+24 300
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.279028
+all need powder -3.70146
+delete speed < 18 need powder -0.726276
+delete speed < 19 need powder -1.02364
+delete speed < 20 need powder -1.21854
+delete speed < 21 need powder -1.35016
+delete speed < 22 need powder -1.45888
+need waste money 16789.1
+
+format
+4 8 10 15 17 29888
+18 18377
+19 11238
+20 10139
+21 8488
+22 4834
+23 1854
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 85143
+18 55255
+19 36878
+20 25640
+21 15501
+22 7013
+23 2179
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.700369
+all need powder -3.81771
+delete speed < 18 need powder -1.0884
+delete speed < 19 need powder -1.32699
+delete speed < 20 need powder -1.4729
+delete speed < 21 need powder -1.60453
+delete speed < 22 need powder -1.71473
+need waste money 15477.8
+
+format
+4 8 11 11 17 50194
+18 29338
+19 14805
+20 10125
+21 8384
+22 4739
+23 1768
+24 304
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 119657
+18 69463
+19 40125
+20 25320
+21 15195
+22 6811
+23 2072
+24 304
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.37965
+all need powder -3.24574
+delete speed < 18 need powder 0.72799
+delete speed < 19 need powder 0.347099
+delete speed < 20 need powder 0.154888
+delete speed < 21 need powder 0.0234362
+delete speed < 22 need powder -0.0854121
+need waste money 23792.5
+
+format
+4 8 11 12 17 50549
+18 29262
+19 14713
+20 9996
+21 8328
+22 4863
+23 1768
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 119819
+18 69270
+19 40008
+20 25295
+21 15299
+22 6971
+23 2108
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 1.03768
+all need powder -3.33944
+delete speed < 18 need powder 0.381541
+delete speed < 19 need powder 0.00171332
+delete speed < 20 need powder -0.189265
+delete speed < 21 need powder -0.319015
+delete speed < 22 need powder -0.427115
+need waste money 22043.2
+
+format
+4 8 11 13 17 43208
+18 29538
+19 14905
+20 10130
+21 8262
+22 4768
+23 1751
+24 316
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 112878
+18 69670
+19 40132
+20 25227
+21 15097
+22 6835
+23 2067
+24 316
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.395124
+all need powder -3.51635
+delete speed < 18 need powder -0.165798
+delete speed < 19 need powder -0.549256
+delete speed < 20 need powder -0.742751
+delete speed < 21 need powder -0.874258
+delete speed < 22 need powder -0.981514
+need waste money 19234.9
+
+format
+4 8 11 14 17 34344
+18 22703
+19 14657
+20 9985
+21 8289
+22 4811
+23 1725
+24 372
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 96886
+18 62542
+19 39839
+20 25182
+21 15197
+22 6908
+23 2097
+24 372
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.313028
+all need powder -3.71143
+delete speed < 18 need powder -0.758996
+delete speed < 19 need powder -1.0538
+delete speed < 20 need powder -1.24413
+delete speed < 21 need powder -1.37379
+delete speed < 22 need powder -1.48142
+need waste money 16671
+
+format
+4 8 11 15 17 29768
+18 18129
+19 11128
+20 10062
+21 8369
+22 4751
+23 1757
+24 344
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 84308
+18 54540
+19 36411
+20 25283
+21 15221
+22 6852
+23 2101
+24 344
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.724458
+all need powder -3.82407
+delete speed < 18 need powder -1.11085
+delete speed < 19 need powder -1.34617
+delete speed < 20 need powder -1.49061
+delete speed < 21 need powder -1.62122
+delete speed < 22 need powder -1.72985
+need waste money 15409.3
+
+format
+4 8 11 16 17 29151
+18 15103
+19 8023
+20 7764
+21 8185
+22 4688
+23 1831
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 75092
+18 45941
+19 30838
+20 22815
+21 15051
+22 6866
+23 2178
+24 347
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.01751
+all need powder -3.90477
+delete speed < 18 need powder -1.39593
+delete speed < 19 need powder -1.59198
+delete speed < 20 need powder -1.69613
+delete speed < 21 need powder -1.79692
+delete speed < 22 need powder -1.90317
+need waste money 14522
+
+format
+4 8 12 12 17 49489
+18 27278
+19 11950
+20 8407
+21 7759
+22 4872
+23 1743
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 111826
+18 62337
+19 35059
+20 23109
+21 14702
+22 6943
+23 2071
+24 328
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.655274
+all need powder -3.4447
+delete speed < 18 need powder 0.012859
+delete speed < 19 need powder -0.341236
+delete speed < 20 need powder -0.496358
+delete speed < 21 need powder -0.605489
+delete speed < 22 need powder -0.706208
+need waste money 20691.4
+
+format
+4 8 12 13 17 41578
+18 27271
+19 11924
+20 8441
+21 7737
+22 4703
+23 1788
+24 285
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 103727
+18 62149
+19 34878
+20 22954
+21 14513
+22 6776
+23 2073
+24 285
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.00459176
+all need powder -3.62618
+delete speed < 18 need powder -0.544317
+delete speed < 19 need powder -0.898323
+delete speed < 20 need powder -1.05311
+delete speed < 21 need powder -1.16268
+delete speed < 22 need powder -1.26312
+need waste money 17844.6
+
+format
+4 8 12 14 17 32943
+18 20610
+19 11954
+20 8431
+21 7996
+22 4787
+23 1779
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 88814
+18 55871
+19 35261
+20 23307
+21 14876
+22 6880
+23 2093
+24 314
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.683314
+all need powder -3.81293
+delete speed < 18 need powder -1.11098
+delete speed < 19 need powder -1.37854
+delete speed < 20 need powder -1.53372
+delete speed < 21 need powder -1.64317
+delete speed < 22 need powder -1.74698
+need waste money 15375.2
+
+format
+4 8 12 15 17 29378
+18 16970
+19 9433
+20 8310
+21 7610
+22 4762
+23 1666
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 78468
+18 49090
+19 32120
+20 22687
+21 14377
+22 6767
+23 2005
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.01909
+all need powder -3.90547
+delete speed < 18 need powder -1.40055
+delete speed < 19 need powder -1.62089
+delete speed < 20 need powder -1.74337
+delete speed < 21 need powder -1.85127
+delete speed < 22 need powder -1.95009
+need waste money 14351.6
+
+format
+4 8 12 16 17 29601
+18 15285
+19 7522
+20 6970
+21 7676
+22 4830
+23 1739
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 73929
+18 44328
+19 29043
+20 21521
+21 14551
+22 6875
+23 2045
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.17792
+all need powder -3.94857
+delete speed < 18 need powder -1.56206
+delete speed < 19 need powder -1.76042
+delete speed < 20 need powder -1.85804
+delete speed < 21 need powder -1.94849
+delete speed < 22 need powder -2.0481
+need waste money 13851.6
+
+format
+4 8 12 17 17 29462
+18 14799
+19 4080
+20 3662
+21 5096
+22 4750
+23 1727
+24 343
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 63919
+18 34457
+19 19658
+20 15578
+21 11916
+22 6820
+23 2070
+24 343
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.49617
+all need powder -4.03624
+delete speed < 18 need powder -1.87856
+delete speed < 19 need powder -2.07064
+delete speed < 20 need powder -2.1236
+delete speed < 21 need powder -2.17112
+delete speed < 22 need powder -2.23727
+need waste money 12890
+
+format
+4 8 13 13 17 29837
+18 25304
+19 8315
+20 3921
+21 4974
+22 3636
+23 1713
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 78006
+18 48169
+19 22865
+20 14550
+21 10629
+22 5655
+23 2019
+24 306
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.786387
+all need powder -3.84104
+delete speed < 18 need powder -1.17365
+delete speed < 19 need powder -1.50208
+delete speed < 20 need powder -1.61001
+delete speed < 21 need powder -1.6609
+delete speed < 22 need powder -1.72546
+need waste money 15642.1
+
+format
+4 8 13 14 17 21397
+18 18562
+19 8169
+20 3982
+21 5125
+22 3757
+23 1749
+24 353
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 63094
+18 41697
+19 23135
+20 14966
+21 10984
+22 5859
+23 2102
+24 353
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.46906
+all need powder -4.02882
+delete speed < 18 need powder -1.74678
+delete speed < 19 need powder -1.98771
+delete speed < 20 need powder -2.09374
+delete speed < 21 need powder -2.14542
+delete speed < 22 need powder -2.21194
+need waste money 13168.4
+
+format
+4 8 13 15 17 17903
+18 15226
+19 5679
+20 4076
+21 5090
+22 3789
+23 1761
+24 361
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 53885
+18 35982
+19 20756
+20 15077
+21 11001
+22 5911
+23 2122
+24 361
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.77335
+all need powder -4.1129
+delete speed < 18 need powder -2.00582
+delete speed < 19 need powder -2.20353
+delete speed < 20 need powder -2.27728
+delete speed < 21 need powder -2.3302
+delete speed < 22 need powder -2.3963
+need waste money 12222.2
+
+format
+4 8 13 16 17 17775
+18 15007
+19 5543
+20 3695
+21 5001
+22 3738
+23 1704
+24 304
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 52767
+18 34992
+19 19985
+20 14442
+21 10747
+22 5746
+23 2008
+24 304
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.79769
+all need powder -4.11962
+delete speed < 18 need powder -2.02851
+delete speed < 19 need powder -2.22338
+delete speed < 20 need powder -2.29536
+delete speed < 21 need powder -2.34335
+delete speed < 22 need powder -2.40829
+need waste money 12175.5
+
+format
+4 8 13 17 17 17870
+18 14982
+19 4004
+20 2359
+21 3942
+22 3653
+23 1792
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 48917
+18 31047
+19 16065
+20 12061
+21 9702
+22 5760
+23 2107
+24 315
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.93438
+all need powder -4.1568
+delete speed < 18 need powder -2.16632
+delete speed < 19 need powder -2.36078
+delete speed < 20 need powder -2.41275
+delete speed < 21 need powder -2.44337
+delete speed < 22 need powder -2.49453
+need waste money 11735.3
+
+format
+4 8 13 18 17 0
+18 14822
+19 3769
+20 209
+21 1780
+22 2231
+23 1694
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 24838
+18 24838
+19 10016
+20 6247
+21 6038
+22 4258
+23 2027
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.36307
+all need powder -4.27465
+delete speed < 18 need powder -2.36307
+delete speed < 19 need powder -2.55544
+delete speed < 20 need powder -2.60435
+delete speed < 21 need powder -2.60707
+delete speed < 22 need powder -2.63017
+need waste money 11146.7
+
+format
+4 9 9 11 17 38699
+18 24440
+19 11718
+20 4275
+21 4462
+22 3002
+23 1296
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 88222
+18 49523
+19 25083
+20 13365
+21 9090
+22 4628
+23 1626
+24 330
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.199255
+all need powder -3.57014
+delete speed < 18 need powder -0.303105
+delete speed < 19 need powder -0.620365
+delete speed < 20 need powder -0.772479
+delete speed < 21 need powder -0.827974
+delete speed < 22 need powder -0.885896
+need waste money 19753.6
+
+format
+4 9 9 12 17 38503
+18 24331
+19 11674
+20 4329
+21 4368
+22 3050
+23 1331
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 87913
+18 49410
+19 25079
+20 13405
+21 9076
+22 4708
+23 1658
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder 0.136258
+all need powder -3.58759
+delete speed < 18 need powder -0.363602
+delete speed < 19 need powder -0.679476
+delete speed < 20 need powder -0.831033
+delete speed < 21 need powder -0.887233
+delete speed < 22 need powder -0.94394
+need waste money 19467.4
+
+format
+4 9 9 13 17 31773
+18 24049
+19 11631
+20 4352
+21 4402
+22 2966
+23 1358
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 80854
+18 49081
+19 25032
+20 13401
+21 9049
+22 4647
+23 1681
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -0.441092
+all need powder -3.74583
+delete speed < 18 need powder -0.853408
+delete speed < 19 need powder -1.16549
+delete speed < 20 need powder -1.31643
+delete speed < 21 need powder -1.3729
+delete speed < 22 need powder -1.43003
+need waste money 16988.5
+
+format
+4 9 9 14 17 23269
+18 17839
+19 11600
+20 4312
+21 4282
+22 3005
+23 1307
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 65945
+18 42676
+19 24837
+20 13237
+21 8925
+22 4643
+23 1638
+24 331
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.12096
+all need powder -3.9333
+delete speed < 18 need powder -1.42304
+delete speed < 19 need powder -1.65463
+delete speed < 20 need powder -1.80523
+delete speed < 21 need powder -1.86121
+delete speed < 22 need powder -1.9168
+need waste money 14515.9
+
+format
+4 9 10 11 17 27596
+18 17628
+19 9088
+20 4288
+21 4311
+22 3056
+23 1265
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 67571
+18 39975
+19 22347
+20 13259
+21 8971
+22 4660
+23 1604
+24 339
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.19332
+all need powder -3.95351
+delete speed < 18 need powder -1.55169
+delete speed < 19 need powder -1.78061
+delete speed < 20 need powder -1.89862
+delete speed < 21 need powder -1.95431
+delete speed < 22 need powder -2.01029
+need waste money 14253.6
+
+format
+4 9 10 12 17 27645
+18 17880
+19 9252
+20 4389
+21 4253
+22 3067
+23 1282
+24 338
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 68106
+18 40461
+19 22581
+20 13329
+21 8940
+22 4687
+23 1620
+24 338
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.20843
+all need powder -3.95729
+delete speed < 18 need powder -1.5673
+delete speed < 19 need powder -1.79941
+delete speed < 20 need powder -1.91951
+delete speed < 21 need powder -1.97649
+delete speed < 22 need powder -2.0317
+need waste money 14131.7
+
+format
+4 9 10 13 17 24208
+18 17841
+19 9006
+20 4433
+21 4365
+22 2931
+23 1369
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 64462
+18 40254
+19 22413
+20 13407
+21 8974
+22 4609
+23 1678
+24 309
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.50177
+all need powder -4.03771
+delete speed < 18 need powder -1.81595
+delete speed < 19 need powder -2.04749
+delete speed < 20 need powder -2.16437
+delete speed < 21 need powder -2.2219
+delete speed < 22 need powder -2.27855
+need waste money 12890
+
+format
+4 9 10 14 17 19653
+18 14420
+19 9210
+20 4431
+21 4303
+22 3086
+23 1299
+24 338
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 56740
+18 37087
+19 22667
+20 13457
+21 9026
+22 4723
+23 1637
+24 338
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.84321
+all need powder -4.13185
+delete speed < 18 need powder -2.09834
+delete speed < 19 need powder -2.28553
+delete speed < 20 need powder -2.40509
+delete speed < 21 need powder -2.46261
+delete speed < 22 need powder -2.51847
+need waste money 11664.3
+
+format
+4 9 10 15 17 16484
+18 10962
+19 6449
+20 4328
+21 4421
+22 3076
+23 1341
+24 360
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 47421
+18 30937
+19 19975
+20 13526
+21 9198
+22 4777
+23 1701
+24 360
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.15726
+all need powder -4.21823
+delete speed < 18 need powder -2.37125
+delete speed < 19 need powder -2.51356
+delete speed < 20 need powder -2.59727
+delete speed < 21 need powder -2.65346
+delete speed < 22 need powder -2.71085
+need waste money 10687.3
+
+format
+4 9 11 11 17 27247
+18 17817
+19 9220
+20 4450
+21 4279
+22 3012
+23 1360
+24 274
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 67659
+18 40412
+19 22595
+20 13375
+21 8925
+22 4646
+23 1634
+24 274
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.1879
+all need powder -3.95162
+delete speed < 18 need powder -1.5416
+delete speed < 19 need powder -1.77288
+delete speed < 20 need powder -1.89257
+delete speed < 21 need powder -1.95034
+delete speed < 22 need powder -2.00588
+need waste money 14264
+
+format
+4 9 11 12 17 27410
+18 17679
+19 9205
+20 4360
+21 4307
+22 3062
+23 1319
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 67697
+18 40287
+19 22608
+20 13403
+21 9043
+22 4736
+23 1674
+24 355
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.21542
+all need powder -3.95942
+delete speed < 18 need powder -1.57132
+delete speed < 19 need powder -1.80086
+delete speed < 20 need powder -1.92038
+delete speed < 21 need powder -1.97699
+delete speed < 22 need powder -2.03291
+need waste money 14128.2
+
+format
+4 9 11 13 17 24393
+18 17340
+19 9152
+20 4370
+21 4374
+22 3063
+23 1333
+24 337
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 64362
+18 39969
+19 22629
+20 13477
+21 9107
+22 4733
+23 1670
+24 337
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.5026
+all need powder -4.03822
+delete speed < 18 need powder -1.81927
+delete speed < 19 need powder -2.04438
+delete speed < 20 need powder -2.16319
+delete speed < 21 need powder -2.21992
+delete speed < 22 need powder -2.2767
+need waste money 12889.8
+
+format
+4 9 11 14 17 19990
+18 14697
+19 9247
+20 4389
+21 4391
+22 2991
+23 1289
+24 305
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 57299
+18 37309
+19 22612
+20 13365
+21 8976
+22 4585
+23 1594
+24 305
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.8317
+all need powder -4.12862
+delete speed < 18 need powder -2.09117
+delete speed < 19 need powder -2.28195
+delete speed < 20 need powder -2.40198
+delete speed < 21 need powder -2.45895
+delete speed < 22 need powder -2.51595
+need waste money 11683.4
+
+format
+4 9 11 15 17 16584
+18 10901
+19 6549
+20 4306
+21 4403
+22 3103
+23 1290
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 47465
+18 30881
+19 19980
+20 13431
+21 9125
+22 4722
+23 1619
+24 329
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.15375
+all need powder -4.21747
+delete speed < 18 need powder -2.36909
+delete speed < 19 need powder -2.51064
+delete speed < 20 need powder -2.59568
+delete speed < 21 need powder -2.65159
+delete speed < 22 need powder -2.70877
+need waste money 10693.3
+
+format
+4 9 11 16 17 16366
+18 10133
+19 5485
+20 3696
+21 4373
+22 3020
+23 1276
+24 308
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 44657
+18 28291
+19 18158
+20 12673
+21 8977
+22 4604
+23 1584
+24 308
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.24315
+all need powder -4.24187
+delete speed < 18 need powder -2.45561
+delete speed < 19 need powder -2.58716
+delete speed < 20 need powder -2.65836
+delete speed < 21 need powder -2.70634
+delete speed < 22 need powder -2.76311
+need waste money 10421.8
+
+format
+4 9 12 12 17 27447
+18 17661
+19 8945
+20 4271
+21 4307
+22 3031
+23 1246
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 67235
+18 39788
+19 22127
+20 13182
+21 8911
+22 4604
+23 1573
+24 327
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.24384
+all need powder -3.96705
+delete speed < 18 need powder -1.60015
+delete speed < 19 need powder -1.82942
+delete speed < 20 need powder -1.94554
+delete speed < 21 need powder -2.00099
+delete speed < 22 need powder -2.0569
+need waste money 14018.7
+
+format
+4 9 12 13 17 24184
+18 17479
+19 9065
+20 4209
+21 4387
+22 2986
+23 1233
+24 321
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 63864
+18 39680
+19 22201
+20 13136
+21 8927
+22 4540
+23 1554
+24 321
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.52425
+all need powder -4.04423
+delete speed < 18 need powder -1.83822
+delete speed < 19 need powder -2.06514
+delete speed < 20 need powder -2.18283
+delete speed < 21 need powder -2.23747
+delete speed < 22 need powder -2.29443
+need waste money 12815.8
+
+format
+4 9 12 14 17 19796
+18 14288
+19 8880
+20 4223
+21 4330
+22 3062
+23 1291
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 56205
+18 36409
+19 22121
+20 13241
+21 9018
+22 4688
+23 1626
+24 335
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.868
+all need powder -4.13864
+delete speed < 18 need powder -2.12497
+delete speed < 19 need powder -2.31044
+delete speed < 20 need powder -2.42571
+delete speed < 21 need powder -2.48053
+delete speed < 22 need powder -2.53674
+need waste money 11574.1
+
+format
+4 9 12 15 17 16583
+18 10749
+19 6395
+20 4285
+21 4362
+22 2983
+23 1303
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 46983
+18 30400
+19 19651
+20 13256
+21 8971
+22 4609
+23 1626
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.18
+all need powder -4.22447
+delete speed < 18 need powder -2.39527
+delete speed < 19 need powder -2.5348
+delete speed < 20 need powder -2.61782
+delete speed < 21 need powder -2.67344
+delete speed < 22 need powder -2.73007
+need waste money 10597.7
+
+format
+4 9 12 16 17 16494
+18 10125
+19 5669
+20 3603
+21 4231
+22 3038
+23 1259
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 44759
+18 28265
+19 18140
+20 12471
+21 8868
+22 4637
+23 1599
+24 340
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.25317
+all need powder -4.24435
+delete speed < 18 need powder -2.46721
+delete speed < 19 need powder -2.59861
+delete speed < 20 need powder -2.67218
+delete speed < 21 need powder -2.71893
+delete speed < 22 need powder -2.77384
+need waste money 10377.4
+
+format
+4 9 12 17 17 16291
+18 9879
+19 3899
+20 1992
+21 3159
+22 2935
+23 1277
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 39755
+18 23464
+19 13585
+20 9686
+21 7694
+22 4535
+23 1600
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.40978
+all need powder -4.28771
+delete speed < 18 need powder -2.62127
+delete speed < 19 need powder -2.74953
+delete speed < 20 need powder -2.80014
+delete speed < 21 need powder -2.826
+delete speed < 22 need powder -2.86701
+need waste money 9908.69
+
+format
+4 9 13 13 17 19013
+18 16913
+19 7305
+20 2255
+21 3208
+22 2567
+23 1342
+24 297
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 52900
+18 33887
+19 16974
+20 9669
+21 7414
+22 4206
+23 1639
+24 297
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -1.86265
+all need powder -4.13739
+delete speed < 18 need powder -2.10952
+delete speed < 19 need powder -2.32912
+delete speed < 20 need powder -2.42397
+delete speed < 21 need powder -2.45325
+delete speed < 22 need powder -2.49491
+need waste money 11852.7
+
+format
+4 9 13 14 17 14858
+18 13552
+19 7208
+20 2311
+21 3076
+22 2610
+23 1331
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 45253
+18 30395
+19 16843
+20 9635
+21 7324
+22 4248
+23 1638
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.20534
+all need powder -4.23155
+delete speed < 18 need powder -2.39825
+delete speed < 19 need powder -2.57419
+delete speed < 20 need powder -2.66778
+delete speed < 21 need powder -2.69778
+delete speed < 22 need powder -2.73772
+need waste money 10626.3
+
+format
+4 9 13 15 17 11342
+18 10122
+19 4687
+20 2380
+21 3104
+22 2548
+23 1308
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 35824
+18 24482
+19 14360
+20 9673
+21 7293
+22 4189
+23 1641
+24 333
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.51522
+all need powder -4.31672
+delete speed < 18 need powder -2.66246
+delete speed < 19 need powder -2.79387
+delete speed < 20 need powder -2.85472
+delete speed < 21 need powder -2.88562
+delete speed < 22 need powder -2.92592
+need waste money 9668.86
+
+format
+4 9 13 16 17 11346
+18 9934
+19 4617
+20 2286
+21 3236
+22 2681
+23 1330
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 35752
+18 24406
+19 14472
+20 9855
+21 7569
+22 4333
+23 1652
+24 322
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.51944
+all need powder -4.3177
+delete speed < 18 need powder -2.6667
+delete speed < 19 need powder -2.79564
+delete speed < 20 need powder -2.85556
+delete speed < 21 need powder -2.88523
+delete speed < 22 need powder -2.92723
+need waste money 9650.8
+
+format
+4 9 13 17 17 11405
+18 10001
+19 3851
+20 1449
+21 2561
+22 2570
+23 1326
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 33512
+18 22107
+19 12106
+20 8255
+21 6806
+22 4245
+23 1675
+24 349
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.59556
+all need powder -4.33871
+delete speed < 18 need powder -2.74361
+delete speed < 19 need powder -2.87342
+delete speed < 20 need powder -2.92341
+delete speed < 21 need powder -2.94222
+delete speed < 22 need powder -2.97546
+need waste money 9416.56
+
+format
+4 9 13 18 17 0
+18 9758
+19 3830
+20 122
+21 1190
+22 1642
+23 1321
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 18170
+18 18170
+19 8412
+20 4582
+21 4460
+22 3270
+23 1628
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.86755
+all need powder -4.41362
+delete speed < 18 need powder -2.86755
+delete speed < 19 need powder -2.99424
+delete speed < 20 need powder -3.04396
+delete speed < 21 need powder -3.04554
+delete speed < 22 need powder -3.06099
+need waste money 9044.56
+
+format
+4 9 14 14 17 8322
+18 8126
+19 6443
+20 687
+21 1210
+22 1501
+23 832
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 27428
+18 19106
+19 10980
+20 4537
+21 3850
+22 2640
+23 1139
+24 307
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.63267
+all need powder -4.34894
+delete speed < 18 need powder -2.7407
+delete speed < 19 need powder -2.84618
+delete speed < 20 need powder -2.92982
+delete speed < 21 need powder -2.93874
+delete speed < 22 need powder -2.95444
+need waste money 9659.95
+
+format
+4 9 14 15 17 4743
+18 4951
+19 3952
+20 701
+21 1242
+22 1418
+23 849
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 18179
+18 13436
+19 8485
+20 4533
+21 3832
+22 2590
+23 1172
+24 323
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.93899
+all need powder -4.43301
+delete speed < 18 need powder -3.00054
+delete speed < 19 need powder -3.06479
+delete speed < 20 need powder -3.11608
+delete speed < 21 need powder -3.12517
+delete speed < 22 need powder -3.14129
+need waste money 8718.04
+
+format
+4 9 14 16 17 4871
+18 5034
+19 3824
+20 705
+21 1221
+22 1436
+23 863
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 18279
+18 13408
+19 8374
+20 4550
+21 3845
+22 2624
+23 1188
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.93877
+all need powder -4.43306
+delete speed < 18 need powder -3.00199
+delete speed < 19 need powder -3.06733
+delete speed < 20 need powder -3.11696
+delete speed < 21 need powder -3.12611
+delete speed < 22 need powder -3.14196
+need waste money 8712.49
+
+format
+4 9 14 17 17 5031
+18 4913
+19 3766
+20 603
+21 1170
+22 1418
+23 884
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 18110
+18 13079
+19 8166
+20 4400
+21 3797
+22 2627
+23 1209
+24 325
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -2.94255
+all need powder -4.43402
+delete speed < 18 need powder -3.00784
+delete speed < 19 need powder -3.0716
+delete speed < 20 need powder -3.12048
+delete speed < 21 need powder -3.1283
+delete speed < 22 need powder -3.14349
+need waste money 8701.46
+
+format
+4 9 14 18 17 0
+18 4905
+19 3770
+20 49
+21 652
+22 1063
+23 877
+24 377
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+17 11693
+18 11693
+19 6788
+20 3018
+21 2969
+22 2317
+23 1254
+24 377
+25 0
+26 0
+27 0
+28 0
+29 0
+30 0
+31 0
+32 0
+33 0
+34 0
+delete speed < 17 need powder -3.05844
+all need powder -4.46591
+delete speed < 18 need powder -3.05844
+delete speed < 19 need powder -3.1221
+delete speed < 20 need powder -3.17103
+delete speed < 21 need powder -3.17166
+delete speed < 22 need powder -3.18013
+need waste money 8540.45
+
+over : 284
